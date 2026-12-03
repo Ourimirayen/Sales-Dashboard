@@ -1,0 +1,1001 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price,region,total_revenue
+ORD_000631,2024-01-01,CUST_0056,Tablet (Electronics),Electronics,4,379.45,North,1517.79
+ORD_000122,2024-01-01,CUST_0032,Monitor (Electronics),Electronics,6,253.24,South,1519.45
+ORD_000735,2024-01-01,CUST_0026,Headphones (Electronics),Electronics,3,86.19,West,258.57
+ORD_000474,2024-01-01,CUST_0029,Dumbbells (Sports),Clothing,6,68.52,West,411.12
+ORD_000848,2024-01-01,CUST_0041,Smartphone (Electronics),Electronics,4,731.5,South,2926.0
+ORD_000660,2024-01-01,CUST_0052,Cookbook (Books),Home & Garden,7,26.6,South,186.22
+ORD_000954,2024-01-01,CUST_0099,T-Shirt (Clothing),Electronics,4,23.82,West,95.3
+ORD_000436,2024-01-01,CUST_0025,Plant (Home & Garden),Sports,9,35.11,West,315.98
+ORD_000825,2024-01-01,CUST_0061,Basketball (Sports),Electronics,9,32.97,West,296.73
+ORD_000247,2024-01-02,CUST_0077,Tool Set (Home & Garden),Electronics,6,139.35,West,836.12
+ORD_000193,2024-01-02,CUST_0022,Smartphone (Electronics),Home & Garden,9,795.64,South,7160.77
+ORD_000480,2024-01-02,CUST_0003,Tool Set (Home & Garden),Clothing,1,98.27,North,98.27
+ORD_000064,2024-01-02,CUST_0004,Dumbbells (Sports),Clothing,10,85.5,South,854.95
+ORD_000018,2024-01-02,CUST_0085,Plant (Home & Garden),Clothing,3,41.17,West,123.5
+ORD_000664,2024-01-03,CUST_0078,Vacuum (Home & Garden),Electronics,8,165.55,East,1324.37
+ORD_000866,2024-01-03,CUST_0022,Basketball (Sports),Home & Garden,1,25.04,South,25.04
+ORD_000219,2024-01-03,CUST_0079,Headphones (Electronics),Home & Garden,10,64.37,North,643.73
+ORD_000726,2024-01-03,CUST_0051,T-Shirt (Clothing),Electronics,5,22.2,West,110.98
+ORD_000167,2024-01-03,CUST_0023,Smartphone (Electronics),Books,1,820.23,West,820.23
+ORD_000964,2024-01-03,CUST_0061,Socks (Clothing),Sports,7,7.13,South,49.89
+ORD_000749,2024-01-03,CUST_0071,Smartphone (Electronics),Electronics,5,667.87,South,3339.37
+ORD_000476,2024-01-04,CUST_0072,Socks (Clothing),Clothing,5,7.56,South,37.79
+ORD_000913,2024-01-04,CUST_0049,Dumbbells (Sports),Books,8,70.23,South,561.84
+ORD_000068,2024-01-04,CUST_0045,Biography (Books),Books,9,24.65,East,221.87
+ORD_000738,2024-01-04,CUST_0065,Coffee Maker (Home & Garden),Sports,9,76.02,West,684.21
+ORD_000930,2024-01-04,CUST_0089,Socks (Clothing),Sports,3,8.23,North,24.68
+ORD_000314,2024-01-04,CUST_0030,Coffee Maker (Home & Garden),Electronics,7,64.95,South,454.66
+ORD_000818,2024-01-05,CUST_0058,Dumbbells (Sports),Sports,5,81.71,North,408.57
+ORD_000700,2024-01-05,CUST_0065,Blender (Home & Garden),Clothing,9,47.17,East,424.51
+ORD_000402,2024-01-05,CUST_0016,Cookbook (Books),Clothing,7,20.27,South,141.92
+ORD_000123,2024-01-05,CUST_0009,Headphones (Electronics),Electronics,6,94.24,East,565.44
+ORD_000598,2024-01-05,CUST_0086,Coffee Maker (Home & Garden),Books,10,83.28,East,832.8
+ORD_000969,2024-01-05,CUST_0025,Socks (Clothing),Books,5,6.82,South,34.09
+ORD_000103,2024-01-05,CUST_0006,Dress (Clothing),Books,5,73.87,West,369.37
+ORD_000322,2024-01-06,CUST_0063,Dress (Clothing),Electronics,5,85.94,South,429.72
+ORD_000927,2024-01-06,CUST_0090,Treadmill (Sports),Clothing,2,1033.24,North,2066.49
+ORD_000901,2024-01-06,CUST_0029,Biography (Books),Clothing,7,27.16,North,190.1
+ORD_000722,2024-01-06,CUST_0093,Textbook (Books),Sports,2,113.12,North,226.23
+ORD_000792,2024-01-06,CUST_0091,Biography (Books),Books,2,30.0,West,59.99
+ORD_000404,2024-01-06,CUST_0068,Monitor (Electronics),Sports,10,334.08,East,3340.83
+ORD_000241,2024-01-07,CUST_0057,Coffee Maker (Home & Garden),Sports,8,85.36,North,682.9
+ORD_000865,2024-01-07,CUST_0060,Monitor (Electronics),Home & Garden,3,245.0,East,735.01
+ORD_000589,2024-01-07,CUST_0051,Tablet (Electronics),Home & Garden,9,338.04,East,3042.39
+ORD_000056,2024-01-08,CUST_0077,Socks (Clothing),Electronics,9,8.07,West,72.63
+ORD_000849,2024-01-08,CUST_0032,Smartphone (Electronics),Electronics,6,694.21,North,4165.28
+ORD_000894,2024-01-08,CUST_0040,Smartphone (Electronics),Sports,10,673.02,North,6730.19
+ORD_000803,2024-01-08,CUST_0078,Tennis Racket (Sports),Clothing,10,58.26,East,582.58
+ORD_000303,2024-01-08,CUST_0034,Blender (Home & Garden),Sports,9,45.74,West,411.63
+ORD_000398,2024-01-08,CUST_0059,Socks (Clothing),Electronics,7,8.77,South,61.38
+ORD_000373,2024-01-08,CUST_0090,Comics (Books),Clothing,10,8.15,North,81.52
+ORD_000673,2024-01-08,CUST_0020,Yoga Mat (Sports),Sports,10,49.23,East,492.35
+ORD_000511,2024-01-08,CUST_0031,Dumbbells (Sports),Books,8,69.27,North,554.12
+ORD_000983,2024-01-09,CUST_0043,Smartphone (Electronics),Clothing,2,712.89,South,1425.78
+ORD_000091,2024-01-09,CUST_0089,Vacuum (Home & Garden),Clothing,2,208.15,West,416.31
+ORD_000253,2024-01-09,CUST_0028,Tool Set (Home & Garden),Sports,5,106.09,South,530.45
+ORD_000586,2024-01-09,CUST_0020,T-Shirt (Clothing),Sports,1,29.79,West,29.79
+ORD_000557,2024-01-09,CUST_0002,Socks (Clothing),Clothing,3,6.47,North,19.41
+ORD_000048,2024-01-09,CUST_0010,Jeans (Clothing),Books,9,49.21,South,442.89
+ORD_000696,2024-01-10,CUST_0029,Tool Set (Home & Garden),Electronics,4,130.26,North,521.02
+ORD_000968,2024-01-10,CUST_0049,Tool Set (Home & Garden),Clothing,1,106.48,West,106.48
+ORD_000466,2024-01-10,CUST_0051,Jacket (Clothing),Sports,7,138.66,West,970.62
+ORD_000235,2024-01-11,CUST_0048,Dumbbells (Sports),Electronics,10,77.3,South,773.0
+ORD_000707,2024-01-11,CUST_0087,Treadmill (Sports),Clothing,6,753.25,West,4519.48
+ORD_000108,2024-01-12,CUST_0062,Tablet (Electronics),Clothing,6,379.35,East,2276.07
+ORD_000752,2024-01-12,CUST_0046,Jeans (Clothing),Clothing,7,53.05,West,371.34
+ORD_000504,2024-01-12,CUST_0003,Jacket (Clothing),Electronics,4,100.39,West,401.55
+ORD_000537,2024-01-12,CUST_0094,Treadmill (Sports),Books,1,902.2,East,902.2
+ORD_000184,2024-01-12,CUST_0099,Socks (Clothing),Sports,7,7.72,West,54.04
+ORD_000827,2024-01-12,CUST_0052,Blender (Home & Garden),Electronics,8,53.95,South,431.61
+ORD_000494,2024-01-12,CUST_0063,Tennis Racket (Sports),Home & Garden,3,62.16,West,186.47
+ORD_000666,2024-01-12,CUST_0047,Dumbbells (Sports),Electronics,4,75.08,South,300.33
+ORD_000539,2024-01-13,CUST_0001,Novel (Books),Electronics,7,14.3,East,100.13
+ORD_000974,2024-01-13,CUST_0072,Vacuum (Home & Garden),Clothing,5,177.74,South,888.7
+ORD_000414,2024-01-13,CUST_0007,Novel (Books),Electronics,5,15.99,West,79.97
+ORD_000883,2024-01-13,CUST_0057,Treadmill (Sports),Electronics,10,843.5,South,8434.98
+ORD_000143,2024-01-13,CUST_0020,Headphones (Electronics),Electronics,9,90.66,South,815.93
+ORD_000365,2024-01-13,CUST_0060,Novel (Books),Clothing,9,15.5,West,139.5
+ORD_000657,2024-01-14,CUST_0065,Textbook (Books),Electronics,4,134.22,East,536.89
+ORD_000856,2024-01-14,CUST_0059,Tennis Racket (Sports),Electronics,6,66.32,North,397.91
+ORD_000862,2024-01-14,CUST_0015,Tennis Racket (Sports),Clothing,9,73.28,North,659.55
+ORD_000047,2024-01-14,CUST_0083,Jacket (Clothing),Home & Garden,5,128.59,North,642.93
+ORD_000073,2024-01-14,CUST_0067,Tablet (Electronics),Electronics,3,389.0,East,1166.99
+ORD_000395,2024-01-15,CUST_0069,Tennis Racket (Sports),Sports,2,65.85,South,131.71
+ORD_000076,2024-01-15,CUST_0078,Novel (Books),Sports,7,14.9,West,104.29
+ORD_000003,2024-01-15,CUST_0095,Monitor (Electronics),Home & Garden,8,299.72,North,2397.75
+ORD_000031,2024-01-15,CUST_0045,Textbook (Books),Sports,5,110.38,East,551.89
+ORD_000086,2024-01-15,CUST_0001,Yoga Mat (Sports),Clothing,5,36.62,West,183.1
+ORD_000873,2024-01-15,CUST_0048,Comics (Books),Books,4,9.69,South,38.76
+ORD_000128,2024-01-15,CUST_0068,Basketball (Sports),Books,10,24.83,South,248.32
+ORD_000445,2024-01-16,CUST_0081,Headphones (Electronics),Electronics,6,66.12,West,396.74
+ORD_000668,2024-01-16,CUST_0042,Cookbook (Books),Home & Garden,7,21.9,North,153.27
+ORD_000477,2024-01-16,CUST_0056,T-Shirt (Clothing),Electronics,1,24.06,East,24.06
+ORD_000352,2024-01-17,CUST_0099,Biography (Books),Home & Garden,2,29.55,West,59.1
+ORD_000982,2024-01-17,CUST_0078,Cookbook (Books),Electronics,2,20.17,West,40.35
+ORD_000788,2024-01-17,CUST_0079,Dumbbells (Sports),Electronics,10,79.09,South,790.88
+ORD_000317,2024-01-17,CUST_0088,Coffee Maker (Home & Garden),Clothing,4,92.73,East,370.93
+ORD_000544,2024-01-17,CUST_0093,Yoga Mat (Sports),Clothing,1,37.53,East,37.53
+ORD_000877,2024-01-17,CUST_0045,Tool Set (Home & Garden),Books,9,127.29,East,1145.61
+ORD_000043,2024-01-18,CUST_0015,Treadmill (Sports),Books,10,721.73,North,7217.33
+ORD_000336,2024-01-18,CUST_0079,Jeans (Clothing),Clothing,6,58.79,North,352.75
+ORD_000870,2024-01-18,CUST_0075,Tennis Racket (Sports),Electronics,10,65.79,South,657.91
+ORD_000423,2024-01-19,CUST_0092,Yoga Mat (Sports),Books,8,46.2,East,369.58
+ORD_000619,2024-01-19,CUST_0032,Headphones (Electronics),Books,8,83.09,West,664.72
+ORD_000949,2024-01-19,CUST_0063,Tablet (Electronics),Electronics,5,318.83,East,1594.15
+ORD_000614,2024-01-19,CUST_0004,Treadmill (Sports),Sports,8,831.11,North,6648.85
+ORD_000551,2024-01-19,CUST_0025,Jacket (Clothing),Books,2,110.1,West,220.2
+ORD_000950,2024-01-20,CUST_0003,Jacket (Clothing),Home & Garden,2,119.15,South,238.3
+ORD_000653,2024-01-20,CUST_0007,Blender (Home & Garden),Electronics,2,53.76,North,107.52
+ORD_000371,2024-01-20,CUST_0029,Textbook (Books),Electronics,8,119.69,West,957.52
+ORD_000817,2024-01-21,CUST_0003,Plant (Home & Garden),Books,7,36.51,West,255.57
+ORD_000040,2024-01-21,CUST_0059,Tool Set (Home & Garden),Electronics,7,123.82,East,866.74
+ORD_000910,2024-01-21,CUST_0017,Basketball (Sports),Home & Garden,9,31.03,South,279.24
+ORD_000306,2024-01-21,CUST_0006,Yoga Mat (Sports),Books,4,42.51,South,170.03
+ORD_000525,2024-01-21,CUST_0036,Novel (Books),Electronics,7,17.65,South,123.52
+ORD_000286,2024-01-21,CUST_0098,Jacket (Clothing),Electronics,9,142.12,West,1279.08
+ORD_000023,2024-01-21,CUST_0039,Yoga Mat (Sports),Electronics,3,51.76,South,155.29
+ORD_000006,2024-01-21,CUST_0082,Basketball (Sports),Electronics,5,34.64,West,173.22
+ORD_000447,2024-01-22,CUST_0024,Vacuum (Home & Garden),Electronics,9,158.33,North,1424.96
+ORD_000298,2024-01-22,CUST_0097,Comics (Books),Home & Garden,6,9.81,North,58.83
+ORD_000822,2024-01-22,CUST_0043,Headphones (Electronics),Electronics,10,66.89,West,668.87
+ORD_000026,2024-01-22,CUST_0092,Dress (Clothing),Home & Garden,4,73.53,North,294.11
+ORD_000429,2024-01-23,CUST_0045,Textbook (Books),Home & Garden,8,103.66,South,829.26
+ORD_000727,2024-01-23,CUST_0001,Textbook (Books),Home & Garden,3,117.56,South,352.67
+ORD_000540,2024-01-23,CUST_0034,Monitor (Electronics),Clothing,6,272.8,South,1636.8
+ORD_000465,2024-01-23,CUST_0072,Plant (Home & Garden),Electronics,6,37.54,West,225.27
+ORD_000081,2024-01-24,CUST_0098,T-Shirt (Clothing),Clothing,5,27.53,South,137.64
+ORD_000209,2024-01-24,CUST_0023,Laptop (Electronics),Electronics,2,811.79,East,1623.59
+ORD_000343,2024-01-24,CUST_0074,Cookbook (Books),Sports,7,20.77,South,145.36
+ORD_000478,2024-01-24,CUST_0068,Vacuum (Home & Garden),Clothing,7,202.27,East,1415.92
+ORD_000326,2024-01-24,CUST_0026,Blender (Home & Garden),Home & Garden,7,46.34,South,324.36
+ORD_000881,2024-01-25,CUST_0017,Treadmill (Sports),Clothing,7,821.99,South,5753.92
+ORD_000568,2024-01-25,CUST_0035,Jacket (Clothing),Clothing,6,130.96,South,785.79
+ORD_000807,2024-01-25,CUST_0079,Treadmill (Sports),Books,10,893.14,South,8931.43
+ORD_000884,2024-01-25,CUST_0002,Novel (Books),Sports,4,16.46,West,65.84
+ORD_000337,2024-01-25,CUST_0018,Monitor (Electronics),Sports,7,259.89,South,1819.23
+ORD_000836,2024-01-26,CUST_0021,Textbook (Books),Home & Garden,5,127.78,South,638.91
+ORD_000709,2024-01-26,CUST_0079,Textbook (Books),Books,6,119.96,South,719.76
+ORD_000846,2024-01-26,CUST_0056,Yoga Mat (Sports),Clothing,6,39.19,West,235.14
+ORD_000903,2024-01-26,CUST_0074,Tennis Racket (Sports),Books,4,56.93,East,227.71
+ORD_000940,2024-01-26,CUST_0066,Textbook (Books),Home & Garden,2,121.42,North,242.84
+ORD_000360,2024-01-26,CUST_0073,Coffee Maker (Home & Garden),Electronics,3,71.65,East,214.96
+ORD_000713,2024-01-27,CUST_0056,Textbook (Books),Electronics,8,107.06,North,856.47
+ORD_000304,2024-01-27,CUST_0089,Monitor (Electronics),Home & Garden,7,244.59,East,1712.13
+ORD_000126,2024-01-27,CUST_0092,Comics (Books),Clothing,10,9.41,North,94.07
+ORD_000596,2024-01-27,CUST_0009,Textbook (Books),Clothing,2,101.05,South,202.1
+ORD_000305,2024-01-27,CUST_0045,Textbook (Books),Clothing,2,118.78,North,237.56
+ORD_000164,2024-01-27,CUST_0051,Tablet (Electronics),Home & Garden,7,286.29,West,2004.04
+ORD_000309,2024-01-28,CUST_0096,Smartphone (Electronics),Electronics,9,722.6,East,6503.37
+ORD_000681,2024-01-28,CUST_0047,Laptop (Electronics),Home & Garden,5,1090.96,East,5454.8
+ORD_000154,2024-01-28,CUST_0075,Coffee Maker (Home & Garden),Sports,4,78.58,West,314.34
+ORD_000153,2024-01-28,CUST_0055,Smartphone (Electronics),Clothing,9,688.71,West,6198.4
+ORD_000558,2024-01-28,CUST_0081,Tennis Racket (Sports),Books,2,68.41,South,136.82
+ORD_000857,2024-01-28,CUST_0058,Basketball (Sports),Clothing,6,35.33,North,212.0
+ORD_000147,2024-01-28,CUST_0074,Laptop (Electronics),Home & Garden,2,1086.63,North,2173.27
+ORD_000105,2024-01-28,CUST_0043,Socks (Clothing),Books,8,9.22,South,73.78
+ORD_000875,2024-01-28,CUST_0038,Dumbbells (Sports),Clothing,10,78.39,West,783.94
+ORD_000502,2024-01-29,CUST_0048,Jeans (Clothing),Electronics,1,48.13,West,48.13
+ORD_000599,2024-01-29,CUST_0064,Tablet (Electronics),Home & Garden,3,391.68,East,1175.05
+ORD_000454,2024-01-29,CUST_0038,Dress (Clothing),Electronics,3,100.47,West,301.42
+ORD_000783,2024-01-29,CUST_0079,Plant (Home & Garden),Books,4,29.12,North,116.48
+ORD_000141,2024-01-29,CUST_0069,Tablet (Electronics),Clothing,6,297.44,South,1784.65
+ORD_000543,2024-01-30,CUST_0078,Socks (Clothing),Books,7,8.11,South,56.79
+ORD_000771,2024-01-30,CUST_0058,Biography (Books),Clothing,7,31.57,North,220.97
+ORD_000778,2024-01-30,CUST_0023,Dress (Clothing),Clothing,3,100.63,West,301.9
+ORD_000698,2024-01-30,CUST_0042,Vacuum (Home & Garden),Clothing,2,191.29,North,382.58
+ORD_000307,2024-01-30,CUST_0021,Cookbook (Books),Electronics,5,23.59,South,117.94
+ORD_000158,2024-01-30,CUST_0026,Coffee Maker (Home & Garden),Electronics,9,77.63,South,698.63
+ORD_000923,2024-01-31,CUST_0027,Tool Set (Home & Garden),Electronics,1,114.94,West,114.94
+ORD_000345,2024-02-01,CUST_0095,Cookbook (Books),Clothing,2,22.38,North,44.75
+ORD_000740,2024-02-01,CUST_0074,Smartphone (Electronics),Clothing,7,590.62,East,4134.36
+ORD_000381,2024-02-01,CUST_0055,Vacuum (Home & Garden),Clothing,1,187.4,South,187.4
+ORD_000463,2024-02-02,CUST_0094,Socks (Clothing),Sports,3,7.41,West,22.23
+ORD_000489,2024-02-02,CUST_0041,Basketball (Sports),Home & Garden,4,28.61,North,114.42
+ORD_000908,2024-02-02,CUST_0045,Cookbook (Books),Books,5,24.09,West,120.44
+ORD_000101,2024-02-02,CUST_0023,Vacuum (Home & Garden),Electronics,4,176.38,North,705.51
+ORD_000110,2024-02-02,CUST_0043,Tool Set (Home & Garden),Clothing,5,112.48,West,562.41
+ORD_000702,2024-02-02,CUST_0030,Novel (Books),Clothing,7,15.73,South,110.14
+ORD_000294,2024-02-02,CUST_0073,Cookbook (Books),Sports,3,23.85,West,71.55
+ORD_000284,2024-02-02,CUST_0089,Plant (Home & Garden),Clothing,7,28.22,East,197.56
+ORD_000830,2024-02-03,CUST_0010,Treadmill (Sports),Home & Garden,7,1069.73,East,7488.09
+ORD_000469,2024-02-03,CUST_0086,Novel (Books),Home & Garden,2,17.59,East,35.18
+ORD_000892,2024-02-03,CUST_0050,Jacket (Clothing),Electronics,2,125.27,South,250.53
+ORD_000437,2024-02-03,CUST_0006,Vacuum (Home & Garden),Electronics,1,179.94,South,179.94
+ORD_000741,2024-02-03,CUST_0064,Tablet (Electronics),Clothing,5,316.68,South,1583.42
+ORD_000791,2024-02-03,CUST_0064,Blender (Home & Garden),Electronics,2,63.1,South,126.19
+ORD_000058,2024-02-04,CUST_0019,Tablet (Electronics),Books,8,388.33,East,3106.63
+ORD_000508,2024-02-04,CUST_0014,Plant (Home & Garden),Sports,9,32.59,South,293.3
+ORD_000118,2024-02-04,CUST_0092,Laptop (Electronics),Electronics,7,1099.12,North,7693.82
+ORD_000315,2024-02-04,CUST_0018,Textbook (Books),Electronics,2,122.6,South,245.2
+ORD_000690,2024-02-04,CUST_0062,Textbook (Books),Books,3,125.66,North,376.97
+ORD_000847,2024-02-05,CUST_0080,Dumbbells (Sports),Electronics,4,91.63,North,366.54
+ORD_000532,2024-02-05,CUST_0098,Dress (Clothing),Electronics,3,89.15,East,267.44
+ORD_000925,2024-02-05,CUST_0092,Yoga Mat (Sports),Clothing,6,41.02,East,246.15
+ORD_000142,2024-02-05,CUST_0025,T-Shirt (Clothing),Sports,5,22.91,South,114.55
+ORD_000369,2024-02-05,CUST_0085,Basketball (Sports),Clothing,7,25.53,West,178.69
+ORD_000611,2024-02-05,CUST_0001,Comics (Books),Books,3,9.79,South,29.37
+ORD_000536,2024-02-06,CUST_0032,Blender (Home & Garden),Electronics,1,61.68,North,61.68
+ORD_000325,2024-02-06,CUST_0009,Blender (Home & Garden),Sports,1,61.01,South,61.01
+ORD_000959,2024-02-06,CUST_0046,Laptop (Electronics),Electronics,8,961.6,West,7692.8
+ORD_000251,2024-02-06,CUST_0092,Coffee Maker (Home & Garden),Home & Garden,5,67.17,South,335.84
+ORD_000114,2024-02-06,CUST_0059,Comics (Books),Electronics,7,10.53,North,73.7
+ORD_000208,2024-02-07,CUST_0006,Socks (Clothing),Electronics,8,8.77,North,70.2
+ORD_000021,2024-02-07,CUST_0095,Coffee Maker (Home & Garden),Books,2,82.92,South,165.84
+ORD_000871,2024-02-07,CUST_0074,Tool Set (Home & Garden),Home & Garden,7,127.81,West,894.7
+ORD_000958,2024-02-07,CUST_0007,Tool Set (Home & Garden),Home & Garden,1,106.91,North,106.91
+ORD_000767,2024-02-07,CUST_0032,Dumbbells (Sports),Clothing,6,97.72,South,586.32
+ORD_000986,2024-02-07,CUST_0078,Plant (Home & Garden),Clothing,6,28.06,North,168.34
+ORD_000300,2024-02-07,CUST_0080,Tennis Racket (Sports),Books,2,63.78,North,127.57
+ORD_000358,2024-02-08,CUST_0037,Laptop (Electronics),Home & Garden,4,874.72,West,3498.87
+ORD_000620,2024-02-08,CUST_0033,Socks (Clothing),Clothing,1,7.22,North,7.22
+ORD_000461,2024-02-08,CUST_0054,Dumbbells (Sports),Sports,9,99.51,North,895.56
+ORD_000575,2024-02-08,CUST_0002,Dress (Clothing),Sports,9,91.29,East,821.61
+ORD_000876,2024-02-08,CUST_0041,Cookbook (Books),Electronics,2,25.25,South,50.49
+ORD_000231,2024-02-08,CUST_0051,T-Shirt (Clothing),Sports,8,21.83,East,174.63
+ORD_000745,2024-02-08,CUST_0023,Yoga Mat (Sports),Electronics,10,40.99,West,409.85
+ORD_000185,2024-02-08,CUST_0098,Yoga Mat (Sports),Sports,4,37.81,East,151.23
+ORD_000077,2024-02-09,CUST_0077,Tool Set (Home & Garden),Electronics,4,99.03,West,396.13
+ORD_000924,2024-02-09,CUST_0015,Smartphone (Electronics),Clothing,3,780.84,West,2342.51
+ORD_000084,2024-02-10,CUST_0024,Tennis Racket (Sports),Books,4,67.14,North,268.55
+ORD_000683,2024-02-10,CUST_0083,Cookbook (Books),Sports,7,27.84,South,194.91
+ORD_000104,2024-02-10,CUST_0069,Comics (Books),Clothing,4,10.49,West,41.95
+ORD_000898,2024-02-11,CUST_0021,Biography (Books),Home & Garden,6,32.37,South,194.22
+ORD_000239,2024-02-11,CUST_0091,Yoga Mat (Sports),Home & Garden,2,45.05,North,90.09
+ORD_000577,2024-02-11,CUST_0085,Novel (Books),Electronics,5,14.16,North,70.8
+ORD_000130,2024-02-11,CUST_0098,Yoga Mat (Sports),Clothing,1,46.76,South,46.76
+ORD_000356,2024-02-12,CUST_0013,Yoga Mat (Sports),Home & Garden,10,50.78,North,507.77
+ORD_000795,2024-02-12,CUST_0061,Yoga Mat (Sports),Sports,2,47.22,North,94.44
+ORD_000500,2024-02-12,CUST_0048,Dress (Clothing),Electronics,6,82.12,North,492.69
+ORD_000943,2024-02-13,CUST_0019,Monitor (Electronics),Electronics,7,299.28,East,2094.96
+ORD_000501,2024-02-13,CUST_0005,Vacuum (Home & Garden),Electronics,7,156.18,East,1093.28
+ORD_000880,2024-02-13,CUST_0097,Coffee Maker (Home & Garden),Electronics,1,93.94,South,93.94
+ORD_000156,2024-02-13,CUST_0035,Comics (Books),Home & Garden,10,10.55,South,105.48
+ORD_000071,2024-02-13,CUST_0016,Cookbook (Books),Clothing,1,26.58,North,26.58
+ORD_000642,2024-02-13,CUST_0079,Cookbook (Books),Electronics,9,29.92,West,269.26
+ORD_000609,2024-02-14,CUST_0065,Tablet (Electronics),Sports,10,387.51,North,3875.12
+ORD_000087,2024-02-14,CUST_0010,T-Shirt (Clothing),Clothing,3,26.35,North,79.05
+ORD_000833,2024-02-14,CUST_0098,Smartphone (Electronics),Electronics,8,664.39,West,5315.15
+ORD_000150,2024-02-14,CUST_0063,Jacket (Clothing),Clothing,4,106.45,West,425.8
+ORD_000829,2024-02-15,CUST_0006,Biography (Books),Home & Garden,5,31.64,North,158.21
+ORD_000328,2024-02-15,CUST_0081,Tool Set (Home & Garden),Electronics,1,104.19,North,104.19
+ORD_000689,2024-02-15,CUST_0099,Jeans (Clothing),Electronics,2,45.66,South,91.32
+ORD_000320,2024-02-15,CUST_0015,Tennis Racket (Sports),Home & Garden,10,75.62,East,756.17
+ORD_000506,2024-02-15,CUST_0062,Socks (Clothing),Electronics,4,9.25,South,37.02
+ORD_000953,2024-02-16,CUST_0026,T-Shirt (Clothing),Electronics,4,26.1,North,104.4
+ORD_000758,2024-02-16,CUST_0096,Jeans (Clothing),Home & Garden,6,62.5,West,375.03
+ORD_000647,2024-02-16,CUST_0098,Smartphone (Electronics),Clothing,4,762.54,East,3050.18
+ORD_000694,2024-02-16,CUST_0075,Monitor (Electronics),Electronics,6,320.76,North,1924.54
+ORD_000853,2024-02-16,CUST_0028,Treadmill (Sports),Home & Garden,7,995.77,South,6970.4
+ORD_000837,2024-02-16,CUST_0060,Dumbbells (Sports),Electronics,8,99.03,West,792.23
+ORD_000408,2024-02-16,CUST_0035,Smartphone (Electronics),Home & Garden,3,761.85,East,2285.55
+ORD_000456,2024-02-16,CUST_0078,Treadmill (Sports),Clothing,1,719.66,South,719.66
+ORD_000655,2024-02-16,CUST_0070,Yoga Mat (Sports),Books,4,43.93,East,175.71
+ORD_000111,2024-02-17,CUST_0078,Jacket (Clothing),Books,6,96.92,North,581.5
+ORD_000287,2024-02-17,CUST_0093,T-Shirt (Clothing),Electronics,8,29.03,West,232.23
+ORD_000843,2024-02-17,CUST_0051,Coffee Maker (Home & Garden),Home & Garden,9,72.27,West,650.42
+ORD_000441,2024-02-17,CUST_0006,Plant (Home & Garden),Sports,8,28.22,North,225.76
+ORD_000075,2024-02-17,CUST_0060,Laptop (Electronics),Home & Garden,1,921.44,North,921.44
+ORD_000312,2024-02-17,CUST_0031,Novel (Books),Books,3,16.83,South,50.5
+ORD_000256,2024-02-17,CUST_0025,Jeans (Clothing),Electronics,8,55.8,West,446.43
+ORD_000249,2024-02-17,CUST_0087,Headphones (Electronics),Home & Garden,4,89.05,West,356.21
+ORD_000656,2024-02-18,CUST_0086,Plant (Home & Garden),Home & Garden,2,35.68,East,71.37
+ORD_000990,2024-02-18,CUST_0045,Comics (Books),Electronics,7,10.66,East,74.6
+ORD_000391,2024-02-18,CUST_0082,Plant (Home & Garden),Clothing,7,36.94,East,258.56
+ORD_000028,2024-02-18,CUST_0049,Tablet (Electronics),Electronics,2,323.27,South,646.55
+ORD_000316,2024-02-18,CUST_0060,Headphones (Electronics),Sports,9,81.78,South,736.0
+ORD_000061,2024-02-19,CUST_0008,Monitor (Electronics),Sports,3,233.53,East,700.58
+ORD_000362,2024-02-19,CUST_0071,Blender (Home & Garden),Electronics,1,49.16,West,49.16
+ORD_000751,2024-02-19,CUST_0034,Tool Set (Home & Garden),Home & Garden,5,138.78,East,693.92
+ORD_000768,2024-02-19,CUST_0084,Jacket (Clothing),Clothing,10,97.46,East,974.62
+ORD_000780,2024-02-20,CUST_0026,Cookbook (Books),Home & Garden,1,29.08,West,29.08
+ORD_000302,2024-02-20,CUST_0018,Basketball (Sports),Sports,4,30.98,South,123.9
+ORD_000383,2024-02-20,CUST_0002,Laptop (Electronics),Electronics,5,845.22,South,4226.08
+ORD_000815,2024-02-20,CUST_0023,Monitor (Electronics),Electronics,4,321.57,North,1286.26
+ORD_000033,2024-02-20,CUST_0032,Jeans (Clothing),Electronics,8,46.1,North,368.82
+ORD_000038,2024-02-20,CUST_0053,Tablet (Electronics),Home & Garden,5,303.48,West,1517.42
+ORD_000736,2024-02-20,CUST_0080,Plant (Home & Garden),Sports,2,36.82,East,73.64
+ORD_000173,2024-02-20,CUST_0092,Monitor (Electronics),Sports,2,263.24,North,526.47
+ORD_000135,2024-02-21,CUST_0080,Tablet (Electronics),Electronics,3,377.08,South,1131.24
+ORD_000775,2024-02-21,CUST_0006,Socks (Clothing),Sports,2,8.76,West,17.52
+ORD_000227,2024-02-21,CUST_0082,Treadmill (Sports),Sports,10,914.11,East,9141.13
+ORD_000183,2024-02-21,CUST_0026,Vacuum (Home & Garden),Electronics,10,144.35,East,1443.51
+ORD_000560,2024-02-21,CUST_0089,T-Shirt (Clothing),Electronics,4,25.66,South,102.62
+ORD_000412,2024-02-21,CUST_0083,Laptop (Electronics),Electronics,1,1097.15,North,1097.15
+ORD_000793,2024-02-22,CUST_0057,Comics (Books),Electronics,6,8.25,South,49.47
+ORD_000571,2024-02-22,CUST_0043,Monitor (Electronics),Home & Garden,8,244.9,North,1959.22
+ORD_000399,2024-02-22,CUST_0060,Dress (Clothing),Sports,10,72.01,North,720.12
+ORD_000017,2024-02-22,CUST_0057,Biography (Books),Home & Garden,4,29.39,East,117.57
+ORD_000080,2024-02-22,CUST_0071,Tablet (Electronics),Clothing,10,329.57,West,3295.69
+ORD_000728,2024-02-22,CUST_0091,Treadmill (Sports),Home & Garden,10,1005.6,North,10056.04
+ORD_000201,2024-02-22,CUST_0055,T-Shirt (Clothing),Electronics,7,22.99,South,160.96
+ORD_000050,2024-02-22,CUST_0029,Plant (Home & Garden),Books,6,38.78,South,232.68
+ORD_000279,2024-02-23,CUST_0100,Dress (Clothing),Electronics,10,99.2,North,991.97
+ORD_000662,2024-02-23,CUST_0021,Blender (Home & Garden),Electronics,3,44.52,West,133.56
+ORD_000195,2024-02-23,CUST_0028,Biography (Books),Electronics,10,24.5,North,244.99
+ORD_000066,2024-02-23,CUST_0085,Socks (Clothing),Books,7,9.3,South,65.1
+ORD_000396,2024-02-23,CUST_0083,T-Shirt (Clothing),Books,2,24.71,South,49.43
+ORD_000260,2024-02-23,CUST_0075,Monitor (Electronics),Clothing,5,232.55,South,1162.76
+ORD_000069,2024-02-23,CUST_0008,Monitor (Electronics),Electronics,10,225.27,West,2252.68
+ORD_000338,2024-02-23,CUST_0002,Jeans (Clothing),Electronics,6,50.12,East,300.71
+ORD_000753,2024-02-23,CUST_0068,Vacuum (Home & Garden),Clothing,2,154.46,West,308.91
+ORD_000410,2024-02-24,CUST_0014,Treadmill (Sports),Home & Garden,8,963.72,South,7709.74
+ORD_000035,2024-02-24,CUST_0087,Comics (Books),Electronics,3,11.74,South,35.23
+ORD_000721,2024-02-24,CUST_0085,Plant (Home & Garden),Electronics,7,39.93,North,279.49
+ORD_000920,2024-02-24,CUST_0009,Jeans (Clothing),Clothing,8,50.73,East,405.81
+ORD_000863,2024-02-25,CUST_0089,Tennis Racket (Sports),Sports,8,75.39,South,603.12
+ORD_000839,2024-02-25,CUST_0097,Smartphone (Electronics),Electronics,8,699.51,East,5596.07
+ORD_000855,2024-02-25,CUST_0064,Dress (Clothing),Electronics,8,83.18,South,665.41
+ORD_000636,2024-02-25,CUST_0077,Basketball (Sports),Sports,9,26.08,East,234.76
+ORD_000697,2024-02-25,CUST_0041,Coffee Maker (Home & Garden),Books,9,71.18,North,640.58
+ORD_000574,2024-02-26,CUST_0058,Dress (Clothing),Electronics,7,70.87,North,496.08
+ORD_000368,2024-02-26,CUST_0064,Headphones (Electronics),Electronics,1,64.29,South,64.29
+ORD_000755,2024-02-26,CUST_0078,Cookbook (Books),Sports,10,29.63,West,296.3
+ORD_000339,2024-02-27,CUST_0093,Plant (Home & Garden),Sports,4,30.58,South,122.33
+ORD_000425,2024-02-27,CUST_0083,Biography (Books),Clothing,3,27.63,West,82.89
+ORD_000519,2024-02-27,CUST_0079,Jacket (Clothing),Electronics,9,118.18,North,1063.6
+ORD_000625,2024-02-27,CUST_0070,Jeans (Clothing),Home & Garden,10,64.15,East,641.51
+ORD_000434,2024-02-27,CUST_0034,Biography (Books),Clothing,10,27.98,North,279.8
+ORD_000025,2024-02-27,CUST_0096,T-Shirt (Clothing),Sports,6,20.04,South,120.22
+ORD_000641,2024-02-27,CUST_0081,Headphones (Electronics),Clothing,8,79.26,South,634.11
+ORD_000389,2024-02-27,CUST_0058,Textbook (Books),Home & Garden,4,111.05,South,444.19
+ORD_000388,2024-02-27,CUST_0067,Dress (Clothing),Home & Garden,4,74.63,West,298.52
+ORD_000029,2024-02-28,CUST_0009,Smartphone (Electronics),Home & Garden,4,780.47,South,3121.86
+ORD_000176,2024-02-28,CUST_0059,Treadmill (Sports),Home & Garden,3,873.77,North,2621.32
+ORD_000712,2024-02-28,CUST_0067,Coffee Maker (Home & Garden),Home & Garden,1,85.99,South,85.99
+ORD_000905,2024-02-28,CUST_0018,Treadmill (Sports),Electronics,1,874.17,North,874.17
+ORD_000400,2024-02-29,CUST_0083,Textbook (Books),Clothing,10,132.31,West,1323.14
+ORD_000679,2024-02-29,CUST_0054,Laptop (Electronics),Clothing,3,1033.66,South,3100.99
+ORD_000046,2024-02-29,CUST_0003,Novel (Books),Sports,5,14.48,West,72.41
+ORD_000366,2024-02-29,CUST_0023,Jacket (Clothing),Clothing,2,131.27,East,262.54
+ORD_000245,2024-02-29,CUST_0040,Jeans (Clothing),Home & Garden,4,51.52,East,206.07
+ORD_000627,2024-03-01,CUST_0080,Dumbbells (Sports),Home & Garden,3,74.55,South,223.65
+ORD_000813,2024-03-01,CUST_0041,Jeans (Clothing),Clothing,5,44.04,West,220.18
+ORD_000821,2024-03-01,CUST_0082,Tool Set (Home & Garden),Sports,6,135.3,North,811.8
+ORD_000646,2024-03-01,CUST_0030,Monitor (Electronics),Electronics,1,295.6,East,295.6
+ORD_000844,2024-03-01,CUST_0064,Jeans (Clothing),Electronics,10,49.5,East,494.98
+ORD_000311,2024-03-01,CUST_0039,Monitor (Electronics),Clothing,2,261.25,East,522.5
+ORD_000916,2024-03-02,CUST_0004,Comics (Books),Electronics,1,9.44,North,9.44
+ORD_000428,2024-03-02,CUST_0063,Plant (Home & Garden),Books,1,33.17,North,33.17
+ORD_000113,2024-03-02,CUST_0018,Vacuum (Home & Garden),Home & Garden,2,212.08,North,424.15
+ORD_000151,2024-03-02,CUST_0076,Smartphone (Electronics),Electronics,10,629.2,South,6291.95
+ORD_000171,2024-03-02,CUST_0076,Laptop (Electronics),Home & Garden,1,810.48,West,810.48
+ORD_000182,2024-03-02,CUST_0037,Blender (Home & Garden),Sports,5,65.4,East,327.01
+ORD_000546,2024-03-02,CUST_0082,Tennis Racket (Sports),Home & Garden,8,71.36,West,570.88
+ORD_000992,2024-03-02,CUST_0063,Comics (Books),Home & Garden,6,8.71,North,52.27
+ORD_000937,2024-03-02,CUST_0096,Coffee Maker (Home & Garden),Clothing,7,86.97,South,608.82
+ORD_000842,2024-03-03,CUST_0042,Jacket (Clothing),Sports,9,130.51,East,1174.62
+ORD_000095,2024-03-03,CUST_0081,Dress (Clothing),Sports,9,98.95,East,890.53
+ORD_000979,2024-03-03,CUST_0020,Socks (Clothing),Electronics,4,6.51,North,26.05
+ORD_000385,2024-03-03,CUST_0013,Dress (Clothing),Clothing,2,90.68,South,181.35
+ORD_000710,2024-03-03,CUST_0056,Tennis Racket (Sports),Home & Garden,4,67.62,South,270.46
+ORD_000422,2024-03-03,CUST_0082,Yoga Mat (Sports),Books,4,39.68,West,158.74
+ORD_000133,2024-03-03,CUST_0008,Novel (Books),Home & Garden,6,15.25,South,91.48
+ORD_000957,2024-03-04,CUST_0100,Textbook (Books),Sports,4,96.19,North,384.75
+ORD_000904,2024-03-04,CUST_0017,Yoga Mat (Sports),Home & Garden,1,52.06,West,52.06
+ORD_000036,2024-03-04,CUST_0069,Biography (Books),Clothing,6,35.76,East,214.55
+ORD_000978,2024-03-05,CUST_0016,Treadmill (Sports),Electronics,4,987.37,West,3949.46
+ORD_000605,2024-03-05,CUST_0038,Tool Set (Home & Garden),Sports,3,143.97,West,431.9
+ORD_000496,2024-03-05,CUST_0037,Monitor (Electronics),Home & Garden,5,247.25,North,1236.26
+ORD_000088,2024-03-05,CUST_0080,Jeans (Clothing),Home & Garden,2,62.9,North,125.79
+ORD_000704,2024-03-05,CUST_0017,Tablet (Electronics),Sports,6,319.43,East,1916.57
+ORD_000372,2024-03-05,CUST_0078,Dress (Clothing),Electronics,4,83.42,North,333.69
+ORD_000148,2024-03-06,CUST_0045,Tool Set (Home & Garden),Electronics,8,125.7,West,1005.6
+ORD_000762,2024-03-06,CUST_0050,Biography (Books),Books,4,30.72,South,122.86
+ORD_000380,2024-03-06,CUST_0020,Blender (Home & Garden),Home & Garden,5,63.04,North,315.18
+ORD_000928,2024-03-06,CUST_0052,Comics (Books),Electronics,1,8.17,North,8.17
+ORD_000495,2024-03-07,CUST_0100,T-Shirt (Clothing),Home & Garden,1,26.66,West,26.66
+ORD_000887,2024-03-07,CUST_0088,Comics (Books),Books,3,10.2,East,30.59
+ORD_000340,2024-03-07,CUST_0013,Smartphone (Electronics),Electronics,1,698.31,South,698.31
+ORD_000334,2024-03-07,CUST_0005,Laptop (Electronics),Electronics,10,831.97,North,8319.71
+ORD_000205,2024-03-08,CUST_0085,Dress (Clothing),Books,2,81.87,East,163.74
+ORD_000948,2024-03-08,CUST_0056,Cookbook (Books),Books,1,22.84,East,22.84
+ORD_000885,2024-03-08,CUST_0096,Novel (Books),Sports,9,14.63,East,131.66
+ORD_000283,2024-03-08,CUST_0098,Socks (Clothing),Clothing,1,6.73,West,6.73
+ORD_000475,2024-03-09,CUST_0063,Monitor (Electronics),Electronics,3,310.31,East,930.94
+ORD_000991,2024-03-09,CUST_0084,Coffee Maker (Home & Garden),Home & Garden,7,85.6,North,599.19
+ORD_000467,2024-03-09,CUST_0020,Jacket (Clothing),Electronics,4,129.24,North,516.96
+ORD_000210,2024-03-09,CUST_0064,Coffee Maker (Home & Garden),Sports,9,67.04,South,603.38
+ORD_000446,2024-03-09,CUST_0046,Blender (Home & Garden),Sports,6,46.22,South,277.32
+ORD_000790,2024-03-09,CUST_0055,Tennis Racket (Sports),Electronics,9,76.06,East,684.52
+ORD_000455,2024-03-09,CUST_0061,Coffee Maker (Home & Garden),Electronics,1,82.51,North,82.51
+ORD_000565,2024-03-09,CUST_0085,Smartphone (Electronics),Clothing,6,796.47,West,4778.82
+ORD_000394,2024-03-10,CUST_0064,Yoga Mat (Sports),Clothing,4,51.29,West,205.16
+ORD_000612,2024-03-10,CUST_0088,T-Shirt (Clothing),Electronics,1,29.55,South,29.55
+ORD_000824,2024-03-10,CUST_0001,Jeans (Clothing),Sports,6,51.51,North,309.03
+ORD_000217,2024-03-10,CUST_0018,Plant (Home & Garden),Home & Garden,8,29.95,West,239.6
+ORD_000945,2024-03-10,CUST_0033,Treadmill (Sports),Books,7,1006.5,South,7045.51
+ORD_000911,2024-03-10,CUST_0073,Cookbook (Books),Electronics,3,25.21,West,75.64
+ORD_000608,2024-03-11,CUST_0071,Dumbbells (Sports),Sports,6,73.06,North,438.36
+ORD_000145,2024-03-11,CUST_0082,Plant (Home & Garden),Sports,8,28.01,North,224.08
+ORD_000090,2024-03-11,CUST_0056,Dumbbells (Sports),Electronics,10,81.27,North,812.7
+ORD_000744,2024-03-12,CUST_0059,Cookbook (Books),Sports,8,21.64,South,173.09
+ORD_000107,2024-03-12,CUST_0018,Cookbook (Books),Electronics,10,21.92,West,219.23
+ORD_000005,2024-03-12,CUST_0068,Tennis Racket (Sports),Home & Garden,10,55.43,West,554.27
+ORD_000981,2024-03-13,CUST_0071,Jeans (Clothing),Home & Garden,5,61.3,West,306.52
+ORD_000041,2024-03-13,CUST_0074,Yoga Mat (Sports),Electronics,5,52.43,West,262.13
+ORD_000835,2024-03-13,CUST_0100,Yoga Mat (Sports),Books,6,45.05,North,270.33
+ORD_000499,2024-03-14,CUST_0099,Laptop (Electronics),Electronics,5,999.12,West,4995.58
+ORD_000787,2024-03-14,CUST_0097,Yoga Mat (Sports),Electronics,2,38.08,South,76.16
+ORD_000667,2024-03-14,CUST_0076,Biography (Books),Clothing,7,26.46,North,185.24
+ORD_000587,2024-03-14,CUST_0064,Yoga Mat (Sports),Home & Garden,4,42.95,East,171.82
+ORD_000159,2024-03-15,CUST_0014,Headphones (Electronics),Electronics,7,67.92,North,475.46
+ORD_000583,2024-03-15,CUST_0089,Yoga Mat (Sports),Electronics,2,48.29,West,96.57
+ORD_000915,2024-03-15,CUST_0095,Jacket (Clothing),Electronics,10,122.87,West,1228.66
+ORD_000929,2024-03-15,CUST_0026,Headphones (Electronics),Home & Garden,10,89.45,North,894.48
+ORD_000763,2024-03-15,CUST_0081,T-Shirt (Clothing),Home & Garden,3,22.79,East,68.38
+ORD_000009,2024-03-15,CUST_0093,Comics (Books),Electronics,2,11.43,North,22.86
+ORD_000265,2024-03-15,CUST_0014,Blender (Home & Garden),Books,1,44.69,East,44.69
+ORD_000521,2024-03-15,CUST_0070,Laptop (Electronics),Electronics,2,819.52,South,1639.04
+ORD_000585,2024-03-16,CUST_0069,Vacuum (Home & Garden),Electronics,10,161.1,East,1610.99
+ORD_000556,2024-03-16,CUST_0054,Monitor (Electronics),Electronics,3,301.68,East,905.03
+ORD_000449,2024-03-16,CUST_0026,Textbook (Books),Electronics,8,96.1,South,768.84
+ORD_000999,2024-03-16,CUST_0014,Tennis Racket (Sports),Sports,5,74.19,North,370.95
+ORD_000963,2024-03-17,CUST_0024,Treadmill (Sports),Sports,9,807.14,South,7264.23
+ORD_000733,2024-03-18,CUST_0054,Tablet (Electronics),Home & Garden,6,354.6,North,2127.57
+ORD_000994,2024-03-18,CUST_0052,Plant (Home & Garden),Home & Garden,5,34.19,West,170.93
+ORD_000858,2024-03-18,CUST_0002,Cookbook (Books),Sports,5,22.12,East,110.61
+ORD_000832,2024-03-18,CUST_0090,Smartphone (Electronics),Home & Garden,5,575.98,East,2879.89
+ORD_000777,2024-03-19,CUST_0097,Tennis Racket (Sports),Clothing,3,64.26,South,192.79
+ORD_000931,2024-03-19,CUST_0026,Vacuum (Home & Garden),Electronics,4,187.74,South,750.95
+ORD_000938,2024-03-19,CUST_0053,Jacket (Clothing),Books,9,96.85,West,871.62
+ORD_000772,2024-03-19,CUST_0070,Monitor (Electronics),Home & Garden,6,306.59,East,1839.55
+ORD_000799,2024-03-20,CUST_0080,Dumbbells (Sports),Home & Garden,1,85.65,North,85.65
+ORD_000649,2024-03-20,CUST_0068,Tool Set (Home & Garden),Electronics,1,102.74,South,102.74
+ORD_000479,2024-03-20,CUST_0035,Basketball (Sports),Sports,9,28.55,South,256.96
+ORD_000845,2024-03-21,CUST_0076,Smartphone (Electronics),Books,10,658.81,West,6588.07
+ORD_000059,2024-03-21,CUST_0067,Dumbbells (Sports),Electronics,10,74.93,East,749.28
+ORD_000191,2024-03-21,CUST_0087,Headphones (Electronics),Electronics,1,94.67,South,94.67
+ORD_000509,2024-03-21,CUST_0063,Headphones (Electronics),Home & Garden,5,66.85,East,334.27
+ORD_000781,2024-03-21,CUST_0077,Biography (Books),Sports,9,32.76,West,294.82
+ORD_000097,2024-03-21,CUST_0026,Tennis Racket (Sports),Books,2,68.3,East,136.59
+ORD_000232,2024-03-22,CUST_0042,Dress (Clothing),Sports,9,87.29,West,785.64
+ORD_000770,2024-03-22,CUST_0054,Basketball (Sports),Home & Garden,5,34.26,South,171.28
+ORD_000692,2024-03-22,CUST_0093,Jeans (Clothing),Books,7,52.33,North,366.32
+ORD_000078,2024-03-22,CUST_0071,Tennis Racket (Sports),Electronics,10,67.89,North,678.9
+ORD_000278,2024-03-22,CUST_0001,Plant (Home & Garden),Electronics,10,41.48,South,414.83
+ORD_000897,2024-03-23,CUST_0085,Comics (Books),Books,2,10.41,West,20.82
+ORD_000602,2024-03-23,CUST_0034,Blender (Home & Garden),Electronics,2,53.11,South,106.22
+ORD_000730,2024-03-23,CUST_0053,Vacuum (Home & Garden),Sports,2,190.8,West,381.59
+ORD_000561,2024-03-23,CUST_0056,Basketball (Sports),Home & Garden,7,30.05,West,210.33
+ORD_000483,2024-03-24,CUST_0001,Novel (Books),Electronics,3,12.42,West,37.27
+ORD_000157,2024-03-24,CUST_0053,Tennis Racket (Sports),Electronics,10,75.37,East,753.65
+ORD_000547,2024-03-24,CUST_0071,Tool Set (Home & Garden),Home & Garden,6,142.29,East,853.76
+ORD_000270,2024-03-24,CUST_0097,Tablet (Electronics),Electronics,6,381.81,West,2290.86
+ORD_000789,2024-03-24,CUST_0036,Dress (Clothing),Clothing,5,75.49,East,377.47
+ORD_000977,2024-03-24,CUST_0006,T-Shirt (Clothing),Electronics,4,28.89,North,115.55
+ORD_000052,2024-03-24,CUST_0035,T-Shirt (Clothing),Electronics,10,29.88,South,298.85
+ORD_000708,2024-03-25,CUST_0089,Basketball (Sports),Clothing,2,24.39,East,48.79
+ORD_000732,2024-03-25,CUST_0061,Yoga Mat (Sports),Electronics,1,47.2,West,47.2
+ORD_000460,2024-03-25,CUST_0021,Plant (Home & Garden),Electronics,3,38.74,South,116.23
+ORD_000760,2024-03-25,CUST_0002,Tablet (Electronics),Electronics,3,371.11,South,1113.34
+ORD_000549,2024-03-26,CUST_0031,Dress (Clothing),Electronics,7,101.75,West,712.24
+ORD_000878,2024-03-26,CUST_0088,Vacuum (Home & Garden),Sports,9,200.12,East,1801.1
+ORD_000146,2024-03-26,CUST_0066,Novel (Books),Electronics,1,15.56,South,15.56
+ORD_000453,2024-03-26,CUST_0075,Blender (Home & Garden),Books,9,46.06,North,414.54
+ORD_000606,2024-03-26,CUST_0097,Dress (Clothing),Books,3,73.96,South,221.88
+ORD_000390,2024-03-26,CUST_0099,Yoga Mat (Sports),Electronics,3,47.17,East,141.51
+ORD_000382,2024-03-26,CUST_0081,Blender (Home & Garden),Home & Garden,2,60.01,East,120.01
+ORD_000711,2024-03-26,CUST_0022,Jacket (Clothing),Electronics,9,99.0,South,890.99
+ORD_000347,2024-03-26,CUST_0067,Blender (Home & Garden),Home & Garden,8,50.29,South,402.35
+ORD_000196,2024-03-27,CUST_0035,Socks (Clothing),Electronics,3,7.06,West,21.19
+ORD_000092,2024-03-28,CUST_0050,Laptop (Electronics),Electronics,6,1124.32,South,6745.91
+ORD_000010,2024-03-28,CUST_0088,Jacket (Clothing),Home & Garden,10,135.22,North,1352.21
+ORD_000019,2024-03-28,CUST_0055,Comics (Books),Electronics,7,11.81,East,82.68
+ORD_000442,2024-03-29,CUST_0029,Vacuum (Home & Garden),Sports,7,169.93,West,1189.49
+ORD_000027,2024-03-29,CUST_0051,Basketball (Sports),Home & Garden,6,28.19,North,169.17
+ORD_000045,2024-03-29,CUST_0029,Treadmill (Sports),Home & Garden,7,746.82,South,5227.71
+ORD_000089,2024-03-29,CUST_0072,Comics (Books),Sports,1,9.38,North,9.38
+ORD_000243,2024-03-30,CUST_0021,Monitor (Electronics),Books,8,228.73,South,1829.8
+ORD_000129,2024-03-30,CUST_0046,Treadmill (Sports),Home & Garden,6,927.13,South,5562.76
+ORD_000514,2024-03-30,CUST_0024,Comics (Books),Clothing,3,11.96,East,35.89
+ORD_000955,2024-03-30,CUST_0072,Smartphone (Electronics),Home & Garden,2,644.34,South,1288.69
+ORD_000510,2024-03-30,CUST_0061,Plant (Home & Garden),Electronics,4,33.44,East,133.76
+ORD_000426,2024-03-30,CUST_0042,Comics (Books),Electronics,4,9.84,North,39.36
+ORD_000223,2024-03-30,CUST_0023,Jacket (Clothing),Sports,6,112.39,North,674.34
+ORD_000618,2024-03-30,CUST_0059,Jeans (Clothing),Home & Garden,7,55.92,North,391.41
+ORD_000677,2024-03-30,CUST_0072,Novel (Books),Clothing,6,12.82,West,76.94
+ORD_000049,2024-03-30,CUST_0092,Basketball (Sports),Clothing,3,25.01,South,75.02
+ORD_000828,2024-03-30,CUST_0096,Vacuum (Home & Garden),Clothing,1,156.2,North,156.2
+ORD_000773,2024-03-31,CUST_0083,Headphones (Electronics),Books,2,69.82,North,139.64
+ORD_000617,2024-03-31,CUST_0043,Yoga Mat (Sports),Home & Garden,10,52.31,South,523.08
+ORD_000161,2024-04-01,CUST_0044,Tablet (Electronics),Books,9,343.24,East,3089.12
+ORD_000819,2024-04-01,CUST_0032,Socks (Clothing),Sports,2,8.56,South,17.13
+ORD_000633,2024-04-01,CUST_0056,Comics (Books),Home & Garden,3,11.79,East,35.37
+ORD_000424,2024-04-01,CUST_0080,Cookbook (Books),Home & Garden,6,26.5,South,158.97
+ORD_000675,2024-04-01,CUST_0027,Laptop (Electronics),Clothing,9,906.86,South,8161.73
+ORD_000742,2024-04-01,CUST_0043,Laptop (Electronics),Sports,7,995.96,North,6971.75
+ORD_000053,2024-04-01,CUST_0006,Vacuum (Home & Garden),Home & Garden,5,168.79,South,843.95
+ORD_000378,2024-04-01,CUST_0031,Treadmill (Sports),Electronics,7,857.07,West,5999.46
+ORD_000512,2024-04-02,CUST_0095,Yoga Mat (Sports),Books,9,52.52,West,472.65
+ORD_000218,2024-04-02,CUST_0087,Treadmill (Sports),Electronics,10,906.28,South,9062.75
+ORD_000810,2024-04-02,CUST_0029,Biography (Books),Electronics,8,24.31,East,194.49
+ORD_000002,2024-04-02,CUST_0059,Plant (Home & Garden),Electronics,1,34.54,East,34.54
+ORD_000274,2024-04-02,CUST_0064,Laptop (Electronics),Clothing,2,1124.88,West,2249.76
+ORD_000327,2024-04-02,CUST_0004,Socks (Clothing),Home & Garden,10,8.89,West,88.91
+ORD_000448,2024-04-02,CUST_0075,Cookbook (Books),Clothing,5,30.0,North,149.99
+ORD_000407,2024-04-03,CUST_0055,Treadmill (Sports),Books,6,781.55,North,4689.32
+ORD_000840,2024-04-03,CUST_0074,Cookbook (Books),Clothing,10,24.38,South,243.76
+ORD_000988,2024-04-03,CUST_0033,Smartphone (Electronics),Clothing,5,675.69,South,3378.46
+ORD_000935,2024-04-03,CUST_0049,Novel (Books),Clothing,2,13.57,South,27.13
+ORD_000457,2024-04-03,CUST_0051,Blender (Home & Garden),Books,3,63.67,North,191.0
+ORD_000917,2024-04-03,CUST_0082,Headphones (Electronics),Home & Garden,8,88.74,East,709.95
+ORD_000914,2024-04-03,CUST_0029,Jacket (Clothing),Electronics,6,131.01,North,786.07
+ORD_000800,2024-04-04,CUST_0087,Dress (Clothing),Home & Garden,6,101.29,South,607.77
+ORD_000989,2024-04-04,CUST_0026,Smartphone (Electronics),Sports,4,602.54,South,2410.16
+ORD_000918,2024-04-04,CUST_0020,Vacuum (Home & Garden),Books,10,171.94,West,1719.4
+ORD_000743,2024-04-04,CUST_0017,Jacket (Clothing),Clothing,4,136.16,East,544.65
+ORD_000074,2024-04-04,CUST_0009,Jacket (Clothing),Sports,3,107.7,East,323.09
+ORD_000723,2024-04-04,CUST_0070,Comics (Books),Clothing,6,9.05,West,54.27
+ORD_000329,2024-04-04,CUST_0016,T-Shirt (Clothing),Sports,8,24.47,North,195.79
+ORD_000505,2024-04-04,CUST_0047,Dumbbells (Sports),Sports,8,86.93,West,695.46
+ORD_000179,2024-04-05,CUST_0028,Basketball (Sports),Home & Garden,2,35.57,West,71.15
+ORD_000438,2024-04-05,CUST_0024,Cookbook (Books),Home & Garden,7,21.1,West,147.71
+ORD_000226,2024-04-05,CUST_0044,Tablet (Electronics),Electronics,7,309.51,South,2166.55
+ORD_000134,2024-04-05,CUST_0006,Vacuum (Home & Garden),Home & Garden,8,147.81,East,1182.47
+ORD_000136,2024-04-05,CUST_0024,Tennis Racket (Sports),Books,10,53.45,West,534.49
+ORD_000473,2024-04-05,CUST_0001,Yoga Mat (Sports),Clothing,7,46.18,West,323.28
+ORD_000533,2024-04-05,CUST_0088,Headphones (Electronics),Books,4,82.37,North,329.5
+ORD_000808,2024-04-05,CUST_0067,Jacket (Clothing),Electronics,6,110.14,East,660.85
+ORD_000308,2024-04-06,CUST_0070,Dumbbells (Sports),Sports,3,86.0,East,257.99
+ORD_000215,2024-04-06,CUST_0030,Dumbbells (Sports),Electronics,3,71.94,West,215.81
+ORD_000716,2024-04-07,CUST_0044,Tablet (Electronics),Sports,4,375.68,West,1502.71
+ORD_000212,2024-04-07,CUST_0043,Blender (Home & Garden),Clothing,10,63.78,West,637.79
+ORD_000379,2024-04-07,CUST_0050,Basketball (Sports),Books,5,34.05,East,170.23
+ORD_000769,2024-04-07,CUST_0001,Vacuum (Home & Garden),Home & Garden,1,150.54,South,150.54
+ORD_000566,2024-04-08,CUST_0061,Jacket (Clothing),Clothing,7,138.65,North,970.58
+ORD_000272,2024-04-08,CUST_0019,Laptop (Electronics),Clothing,3,1007.34,North,3022.03
+ORD_000115,2024-04-08,CUST_0060,Dress (Clothing),Electronics,4,82.8,South,331.2
+ORD_000541,2024-04-08,CUST_0062,Plant (Home & Garden),Electronics,2,29.98,West,59.97
+ORD_000323,2024-04-08,CUST_0040,Dumbbells (Sports),Clothing,2,86.95,South,173.91
+ORD_000254,2024-04-08,CUST_0041,Tablet (Electronics),Electronics,1,324.35,North,324.35
+ORD_000718,2024-04-08,CUST_0035,Dress (Clothing),Clothing,6,100.24,North,601.43
+ORD_000361,2024-04-08,CUST_0052,Biography (Books),Clothing,6,30.23,West,181.38
+ORD_000851,2024-04-08,CUST_0062,T-Shirt (Clothing),Home & Garden,6,29.09,West,174.54
+ORD_000531,2024-04-08,CUST_0077,Plant (Home & Garden),Books,6,38.85,East,233.11
+ORD_000240,2024-04-08,CUST_0009,Headphones (Electronics),Books,10,71.35,West,713.46
+ORD_000330,2024-04-08,CUST_0015,Socks (Clothing),Clothing,3,7.07,South,21.22
+ORD_000409,2024-04-08,CUST_0055,Jeans (Clothing),Electronics,5,55.12,North,275.59
+ORD_000553,2024-04-09,CUST_0014,Tablet (Electronics),Electronics,9,377.22,East,3394.99
+ORD_000468,2024-04-09,CUST_0096,Comics (Books),Books,4,8.97,West,35.9
+ORD_000012,2024-04-09,CUST_0066,Tablet (Electronics),Sports,7,347.5,West,2432.48
+ORD_000962,2024-04-09,CUST_0016,Yoga Mat (Sports),Books,4,40.81,East,163.24
+ORD_000462,2024-04-09,CUST_0056,Yoga Mat (Sports),Clothing,8,44.71,West,357.65
+ORD_000980,2024-04-10,CUST_0080,Basketball (Sports),Books,4,30.9,East,123.6
+ORD_000397,2024-04-10,CUST_0086,Plant (Home & Garden),Books,5,41.74,South,208.68
+ORD_000900,2024-04-10,CUST_0055,Treadmill (Sports),Books,4,898.11,East,3592.45
+ORD_000189,2024-04-10,CUST_0038,Yoga Mat (Sports),Clothing,10,39.97,North,399.73
+ORD_000119,2024-04-10,CUST_0051,Comics (Books),Clothing,9,10.99,North,98.87
+ORD_000682,2024-04-10,CUST_0071,Biography (Books),Electronics,10,28.65,South,286.47
+ORD_000464,2024-04-10,CUST_0059,Tablet (Electronics),Books,9,389.34,North,3504.03
+ORD_000528,2024-04-10,CUST_0003,Dress (Clothing),Sports,9,83.39,North,750.54
+ORD_000493,2024-04-10,CUST_0050,Vacuum (Home & Garden),Home & Garden,4,174.2,South,696.81
+ORD_000669,2024-04-11,CUST_0051,Dumbbells (Sports),Home & Garden,9,72.27,West,650.44
+ORD_000725,2024-04-11,CUST_0065,Jeans (Clothing),Sports,5,59.98,East,299.89
+ORD_000765,2024-04-12,CUST_0070,Socks (Clothing),Sports,4,9.35,East,37.42
+ORD_000007,2024-04-12,CUST_0068,Socks (Clothing),Electronics,4,7.28,West,29.12
+ORD_000168,2024-04-12,CUST_0056,Comics (Books),Electronics,5,11.73,West,58.65
+ORD_000125,2024-04-12,CUST_0084,Dress (Clothing),Home & Garden,6,74.05,South,444.29
+ORD_000000,2024-04-12,CUST_0058,Monitor (Electronics),Sports,1,243.67,South,243.67
+ORD_000403,2024-04-12,CUST_0088,Vacuum (Home & Garden),Electronics,5,173.06,West,865.31
+ORD_000805,2024-04-13,CUST_0026,Textbook (Books),Home & Garden,10,132.01,East,1320.13
+ORD_000353,2024-04-13,CUST_0042,Cookbook (Books),Electronics,7,28.18,North,197.28
+ORD_000233,2024-04-13,CUST_0007,Vacuum (Home & Garden),Sports,5,171.14,South,855.72
+ORD_000062,2024-04-13,CUST_0084,Socks (Clothing),Clothing,7,7.68,West,53.75
+ORD_000341,2024-04-13,CUST_0004,Cookbook (Books),Clothing,9,22.76,North,204.84
+ORD_000117,2024-04-13,CUST_0057,Blender (Home & Garden),Home & Garden,7,48.39,South,338.74
+ORD_000269,2024-04-13,CUST_0099,Blender (Home & Garden),Electronics,4,48.54,North,194.18
+ORD_000013,2024-04-13,CUST_0044,Socks (Clothing),Sports,7,7.1,South,49.68
+ORD_000629,2024-04-14,CUST_0087,Biography (Books),Electronics,8,32.13,South,257.04
+ORD_000517,2024-04-14,CUST_0050,Jacket (Clothing),Home & Garden,2,120.94,North,241.89
+ORD_000717,2024-04-14,CUST_0098,Jeans (Clothing),Books,1,63.43,East,63.43
+ORD_000542,2024-04-14,CUST_0079,Headphones (Electronics),Electronics,2,66.44,North,132.88
+ORD_000067,2024-04-15,CUST_0067,Jacket (Clothing),Clothing,2,102.61,South,205.22
+ORD_000417,2024-04-15,CUST_0049,Biography (Books),Clothing,9,24.19,South,217.71
+ORD_000779,2024-04-15,CUST_0023,Basketball (Sports),Home & Garden,7,32.11,West,224.8
+ORD_000841,2024-04-16,CUST_0063,Headphones (Electronics),Electronics,2,73.93,South,147.87
+ORD_000004,2024-04-16,CUST_0011,Jeans (Clothing),Home & Garden,2,48.98,West,97.96
+ORD_000869,2024-04-16,CUST_0097,Plant (Home & Garden),Clothing,5,37.42,North,187.1
+ORD_000401,2024-04-17,CUST_0062,Dumbbells (Sports),Books,9,71.24,North,641.15
+ORD_000615,2024-04-17,CUST_0082,Socks (Clothing),Home & Garden,2,7.07,South,14.14
+ORD_000155,2024-04-17,CUST_0019,Novel (Books),Sports,10,17.61,West,176.09
+ORD_000034,2024-04-17,CUST_0069,Biography (Books),Electronics,7,34.78,West,243.44
+ORD_000888,2024-04-18,CUST_0009,Coffee Maker (Home & Garden),Home & Garden,6,92.58,South,555.49
+ORD_000699,2024-04-18,CUST_0098,Basketball (Sports),Clothing,2,26.38,North,52.76
+ORD_000604,2024-04-18,CUST_0029,Coffee Maker (Home & Garden),Books,2,71.68,East,143.35
+ORD_000405,2024-04-18,CUST_0015,Blender (Home & Garden),Clothing,10,47.85,South,478.47
+ORD_000906,2024-04-18,CUST_0042,Vacuum (Home & Garden),Electronics,1,158.26,South,158.26
+ORD_000860,2024-04-18,CUST_0071,Jeans (Clothing),Sports,9,54.44,East,489.99
+ORD_000576,2024-04-18,CUST_0004,Plant (Home & Garden),Sports,10,37.91,West,379.09
+ORD_000301,2024-04-18,CUST_0055,Headphones (Electronics),Clothing,8,90.16,North,721.28
+ORD_000734,2024-04-19,CUST_0040,Biography (Books),Books,6,33.0,West,197.97
+ORD_000277,2024-04-19,CUST_0062,Smartphone (Electronics),Electronics,10,559.38,East,5593.75
+ORD_000890,2024-04-20,CUST_0081,Treadmill (Sports),Clothing,6,744.12,East,4464.73
+ORD_000797,2024-04-20,CUST_0055,Yoga Mat (Sports),Electronics,6,46.06,East,276.37
+ORD_000079,2024-04-20,CUST_0015,Vacuum (Home & Garden),Home & Garden,2,214.83,East,429.66
+ORD_000562,2024-04-20,CUST_0094,Novel (Books),Books,4,12.08,West,48.32
+ORD_000310,2024-04-20,CUST_0048,T-Shirt (Clothing),Clothing,5,27.97,South,139.84
+ORD_000893,2024-04-20,CUST_0094,Treadmill (Sports),Books,10,811.21,North,8112.12
+ORD_000891,2024-04-20,CUST_0017,Plant (Home & Garden),Books,5,34.39,North,171.95
+ORD_000054,2024-04-20,CUST_0012,Textbook (Books),Books,8,98.96,South,791.72
+ORD_000867,2024-04-20,CUST_0063,Jacket (Clothing),Clothing,8,125.06,South,1000.49
+ORD_000757,2024-04-21,CUST_0071,Yoga Mat (Sports),Electronics,9,53.7,South,483.31
+ORD_000271,2024-04-21,CUST_0024,Blender (Home & Garden),Electronics,8,63.06,North,504.5
+ORD_000244,2024-04-21,CUST_0090,T-Shirt (Clothing),Electronics,3,25.99,West,77.98
+ORD_000912,2024-04-21,CUST_0014,Vacuum (Home & Garden),Electronics,7,154.78,South,1083.49
+ORD_000548,2024-04-21,CUST_0093,Plant (Home & Garden),Electronics,2,38.05,East,76.1
+ORD_000934,2024-04-22,CUST_0092,Novel (Books),Home & Garden,10,12.26,North,122.61
+ORD_000538,2024-04-22,CUST_0013,Monitor (Electronics),Clothing,10,230.17,South,2301.69
+ORD_000246,2024-04-22,CUST_0045,Blender (Home & Garden),Books,5,64.97,East,324.86
+ORD_000951,2024-04-22,CUST_0049,Comics (Books),Clothing,9,10.88,East,97.9
+ORD_000634,2024-04-22,CUST_0018,Jeans (Clothing),Sports,3,45.18,East,135.54
+ORD_000545,2024-04-22,CUST_0098,Biography (Books),Sports,2,27.64,South,55.27
+ORD_000266,2024-04-22,CUST_0066,Jeans (Clothing),Books,9,46.63,South,419.65
+ORD_000896,2024-04-22,CUST_0075,Smartphone (Electronics),Home & Garden,7,622.59,South,4358.16
+ORD_000181,2024-04-22,CUST_0049,Monitor (Electronics),Sports,8,276.73,West,2213.81
+ORD_000188,2024-04-22,CUST_0080,Biography (Books),Sports,10,28.88,South,288.83
+ORD_000850,2024-04-22,CUST_0015,Basketball (Sports),Electronics,5,28.68,North,143.42
+ORD_000190,2024-04-22,CUST_0077,Monitor (Electronics),Home & Garden,4,282.72,West,1130.87
+ORD_000739,2024-04-22,CUST_0100,Basketball (Sports),Sports,5,35.65,East,178.23
+ORD_000192,2024-04-22,CUST_0054,Biography (Books),Clothing,8,33.61,West,268.85
+ORD_000415,2024-04-23,CUST_0030,Comics (Books),Clothing,5,9.97,North,49.87
+ORD_000344,2024-04-23,CUST_0061,T-Shirt (Clothing),Clothing,7,26.64,East,186.48
+ORD_000520,2024-04-23,CUST_0079,Basketball (Sports),Clothing,3,34.84,North,104.51
+ORD_000693,2024-04-24,CUST_0022,Yoga Mat (Sports),Home & Garden,2,53.18,North,106.36
+ORD_000872,2024-04-24,CUST_0025,Monitor (Electronics),Electronics,10,289.06,East,2890.63
+ORD_000516,2024-04-24,CUST_0082,Dumbbells (Sports),Home & Garden,5,84.08,South,420.41
+ORD_000376,2024-04-24,CUST_0095,Vacuum (Home & Garden),Clothing,5,158.55,West,792.75
+ORD_000296,2024-04-24,CUST_0042,Tennis Racket (Sports),Electronics,3,53.16,South,159.47
+ORD_000796,2024-04-24,CUST_0002,Vacuum (Home & Garden),Books,4,213.88,West,855.52
+ORD_000864,2024-04-24,CUST_0087,Yoga Mat (Sports),Home & Garden,10,50.07,East,500.75
+ORD_000211,2024-04-25,CUST_0087,Treadmill (Sports),Electronics,5,946.86,North,4734.29
+ORD_000264,2024-04-25,CUST_0075,T-Shirt (Clothing),Electronics,5,22.66,East,113.31
+ORD_000331,2024-04-25,CUST_0099,Vacuum (Home & Garden),Electronics,10,193.65,West,1936.5
+ORD_000166,2024-04-25,CUST_0086,Blender (Home & Garden),Sports,8,62.77,East,502.15
+ORD_000406,2024-04-25,CUST_0089,Dumbbells (Sports),Books,10,90.87,South,908.7
+ORD_000672,2024-04-26,CUST_0070,Yoga Mat (Sports),Electronics,8,49.95,South,399.59
+ORD_000443,2024-04-26,CUST_0025,Tennis Racket (Sports),Sports,4,54.34,North,217.34
+ORD_000427,2024-04-26,CUST_0017,T-Shirt (Clothing),Sports,2,22.79,North,45.59
+ORD_000011,2024-04-26,CUST_0022,Yoga Mat (Sports),Sports,9,44.07,East,396.63
+ORD_000639,2024-04-26,CUST_0061,Dress (Clothing),Home & Garden,6,98.33,South,589.98
+ORD_000995,2024-04-26,CUST_0068,Socks (Clothing),Home & Garden,1,6.86,East,6.86
+ORD_000661,2024-04-26,CUST_0029,Novel (Books),Sports,3,15.14,South,45.41
+ORD_000564,2024-04-26,CUST_0084,Monitor (Electronics),Clothing,2,290.28,South,580.56
+ORD_000321,2024-04-26,CUST_0004,Monitor (Electronics),Books,4,290.67,East,1162.68
+ORD_000748,2024-04-27,CUST_0053,Jeans (Clothing),Books,10,49.24,North,492.41
+ORD_000663,2024-04-27,CUST_0090,Headphones (Electronics),Books,10,76.27,North,762.74
+ORD_000177,2024-04-27,CUST_0033,Blender (Home & Garden),Clothing,2,50.74,East,101.48
+ORD_000440,2024-04-27,CUST_0087,Treadmill (Sports),Home & Garden,5,805.89,West,4029.43
+ORD_000650,2024-04-27,CUST_0067,Treadmill (Sports),Clothing,3,878.49,South,2635.46
+ORD_000933,2024-04-27,CUST_0046,Novel (Books),Electronics,3,17.25,South,51.74
+ORD_000703,2024-04-27,CUST_0018,Blender (Home & Garden),Electronics,1,53.48,South,53.48
+ORD_000947,2024-04-27,CUST_0049,Tool Set (Home & Garden),Sports,10,115.93,South,1159.33
+ORD_000801,2024-04-27,CUST_0038,Treadmill (Sports),Home & Garden,1,969.61,North,969.61
+ORD_000874,2024-04-28,CUST_0043,Laptop (Electronics),Sports,9,879.47,West,7915.23
+ORD_000701,2024-04-28,CUST_0031,Tennis Racket (Sports),Electronics,7,77.99,East,545.9
+ORD_000297,2024-04-28,CUST_0019,Jacket (Clothing),Sports,10,109.88,South,1098.79
+ORD_000421,2024-04-29,CUST_0072,Comics (Books),Sports,9,9.8,South,88.2
+ORD_000996,2024-04-29,CUST_0026,Comics (Books),Books,3,11.06,South,33.17
+ORD_000261,2024-04-29,CUST_0038,Blender (Home & Garden),Books,10,58.15,South,581.47
+ORD_000523,2024-04-29,CUST_0015,Dress (Clothing),Home & Garden,8,79.59,North,636.74
+ORD_000165,2024-04-30,CUST_0043,Tool Set (Home & Garden),Sports,7,118.48,East,829.35
+ORD_000838,2024-04-30,CUST_0081,Monitor (Electronics),Sports,4,320.72,West,1282.86
+ORD_000163,2024-04-30,CUST_0065,Dumbbells (Sports),Electronics,8,78.28,East,626.25
+ORD_000907,2024-04-30,CUST_0084,Biography (Books),Home & Garden,1,29.26,South,29.26
+ORD_000597,2024-05-01,CUST_0100,Cookbook (Books),Sports,6,26.72,East,160.32
+ORD_000814,2024-05-01,CUST_0041,Socks (Clothing),Home & Garden,3,7.31,South,21.92
+ORD_000580,2024-05-01,CUST_0094,Socks (Clothing),Electronics,6,7.82,East,46.89
+ORD_000435,2024-05-01,CUST_0036,Textbook (Books),Books,6,130.71,West,784.24
+ORD_000008,2024-05-01,CUST_0098,T-Shirt (Clothing),Electronics,8,22.24,West,177.89
+ORD_000674,2024-05-01,CUST_0088,Novel (Books),Books,1,16.78,North,16.78
+ORD_000750,2024-05-02,CUST_0079,Laptop (Electronics),Home & Garden,6,976.5,North,5859.02
+ORD_000570,2024-05-02,CUST_0050,Headphones (Electronics),Clothing,4,74.01,West,296.05
+ORD_000206,2024-05-02,CUST_0025,Yoga Mat (Sports),Home & Garden,5,53.64,East,268.22
+ORD_000102,2024-05-02,CUST_0043,Comics (Books),Electronics,10,9.38,South,93.81
+ORD_000083,2024-05-03,CUST_0022,Tennis Racket (Sports),Books,9,55.32,North,497.91
+ORD_000416,2024-05-03,CUST_0083,Textbook (Books),Books,1,140.31,West,140.31
+ORD_000216,2024-05-03,CUST_0077,Jacket (Clothing),Clothing,10,136.52,South,1365.21
+ORD_000488,2024-05-03,CUST_0087,T-Shirt (Clothing),Sports,10,25.01,West,250.12
+ORD_000131,2024-05-03,CUST_0067,Cookbook (Books),Books,3,27.39,West,82.17
+ORD_000324,2024-05-03,CUST_0009,Laptop (Electronics),Home & Garden,10,1190.14,West,11901.41
+ORD_000386,2024-05-04,CUST_0092,Headphones (Electronics),Books,4,69.54,South,278.17
+ORD_000439,2024-05-05,CUST_0018,Tablet (Electronics),Clothing,10,333.58,North,3335.76
+ORD_000621,2024-05-05,CUST_0028,Treadmill (Sports),Clothing,4,1007.17,West,4028.67
+ORD_000960,2024-05-05,CUST_0046,Tennis Racket (Sports),Home & Garden,3,74.13,East,222.4
+ORD_000794,2024-05-05,CUST_0069,Basketball (Sports),Sports,10,32.57,West,325.75
+ORD_000624,2024-05-05,CUST_0060,Jacket (Clothing),Home & Garden,5,98.89,East,494.43
+ORD_000199,2024-05-05,CUST_0046,Comics (Books),Electronics,3,8.41,East,25.24
+ORD_000879,2024-05-05,CUST_0040,Monitor (Electronics),Sports,5,308.82,South,1544.08
+ORD_000854,2024-05-06,CUST_0081,T-Shirt (Clothing),Electronics,9,29.02,North,261.17
+ORD_000430,2024-05-06,CUST_0077,Jacket (Clothing),Electronics,1,138.51,North,138.51
+ORD_000628,2024-05-06,CUST_0034,Vacuum (Home & Garden),Home & Garden,5,187.66,South,938.3
+ORD_000349,2024-05-06,CUST_0009,Laptop (Electronics),Sports,7,1176.94,East,8238.61
+ORD_000276,2024-05-07,CUST_0035,Monitor (Electronics),Electronics,7,256.33,West,1794.33
+ORD_000230,2024-05-07,CUST_0040,Tablet (Electronics),Electronics,7,410.55,South,2873.82
+ORD_000160,2024-05-07,CUST_0045,Novel (Books),Home & Garden,2,17.58,South,35.16
+ORD_000481,2024-05-07,CUST_0007,Dress (Clothing),Electronics,2,74.0,West,148.0
+ORD_000293,2024-05-07,CUST_0054,Monitor (Electronics),Clothing,5,312.73,East,1563.66
+ORD_000289,2024-05-07,CUST_0023,Biography (Books),Electronics,3,25.16,East,75.48
+ORD_000335,2024-05-07,CUST_0020,Vacuum (Home & Garden),Books,1,165.49,North,165.49
+ORD_000559,2024-05-07,CUST_0078,Textbook (Books),Electronics,5,103.85,North,519.27
+ORD_000719,2024-05-08,CUST_0001,Cookbook (Books),Home & Garden,2,24.87,North,49.74
+ORD_000162,2024-05-08,CUST_0088,Socks (Clothing),Clothing,4,6.98,South,27.92
+ORD_000093,2024-05-08,CUST_0012,Textbook (Books),Home & Garden,8,130.32,South,1042.54
+ORD_000433,2024-05-08,CUST_0010,Treadmill (Sports),Sports,10,924.78,East,9247.76
+ORD_000234,2024-05-08,CUST_0050,Biography (Books),Electronics,5,35.58,West,177.9
+ORD_000248,2024-05-08,CUST_0049,Plant (Home & Garden),Sports,1,37.99,South,37.99
+ORD_000197,2024-05-08,CUST_0060,Monitor (Electronics),Home & Garden,2,326.44,West,652.87
+ORD_000444,2024-05-08,CUST_0055,Blender (Home & Garden),Electronics,4,49.65,East,198.6
+ORD_000200,2024-05-09,CUST_0072,Textbook (Books),Electronics,10,129.72,West,1297.15
+ORD_000194,2024-05-09,CUST_0016,Tablet (Electronics),Sports,4,367.88,West,1471.53
+ORD_000859,2024-05-09,CUST_0036,Dress (Clothing),Electronics,1,85.68,South,85.68
+ORD_000507,2024-05-09,CUST_0099,Comics (Books),Electronics,6,9.15,South,54.89
+ORD_000351,2024-05-09,CUST_0011,Tablet (Electronics),Electronics,3,360.65,South,1081.94
+ORD_000186,2024-05-09,CUST_0099,Headphones (Electronics),Home & Garden,1,79.29,South,79.29
+ORD_000976,2024-05-09,CUST_0092,Novel (Books),Clothing,4,17.32,North,69.28
+ORD_000022,2024-05-09,CUST_0014,Headphones (Electronics),Electronics,4,78.18,East,312.72
+ORD_000973,2024-05-09,CUST_0058,Tennis Racket (Sports),Electronics,4,58.33,North,233.34
+ORD_000051,2024-05-09,CUST_0079,Plant (Home & Garden),Electronics,1,36.82,East,36.82
+ORD_000187,2024-05-10,CUST_0040,Biography (Books),Sports,2,24.3,West,48.59
+ORD_000015,2024-05-10,CUST_0042,T-Shirt (Clothing),Home & Garden,2,25.73,East,51.47
+ORD_000632,2024-05-10,CUST_0013,Yoga Mat (Sports),Electronics,8,46.47,South,371.73
+ORD_000121,2024-05-10,CUST_0027,Novel (Books),Clothing,10,17.27,West,172.68
+ORD_000257,2024-05-10,CUST_0058,Tennis Racket (Sports),Clothing,7,74.36,West,520.51
+ORD_000922,2024-05-10,CUST_0079,Jacket (Clothing),Books,8,140.77,South,1126.13
+ORD_000037,2024-05-10,CUST_0042,Yoga Mat (Sports),Electronics,4,51.63,East,206.54
+ORD_000610,2024-05-11,CUST_0097,Dumbbells (Sports),Electronics,3,83.19,East,249.57
+ORD_000063,2024-05-11,CUST_0047,Comics (Books),Clothing,7,9.68,West,67.73
+ORD_000784,2024-05-11,CUST_0044,Dress (Clothing),Electronics,3,80.22,South,240.67
+ORD_000804,2024-05-11,CUST_0029,Dumbbells (Sports),Sports,5,93.28,South,466.41
+ORD_000137,2024-05-11,CUST_0048,Novel (Books),Sports,8,17.47,East,139.76
+ORD_000806,2024-05-11,CUST_0035,Smartphone (Electronics),Sports,5,647.91,West,3239.57
+ORD_000044,2024-05-11,CUST_0071,T-Shirt (Clothing),Electronics,5,28.05,East,140.27
+ORD_000581,2024-05-12,CUST_0006,Comics (Books),Clothing,7,10.67,East,74.72
+ORD_000826,2024-05-12,CUST_0014,Blender (Home & Garden),Home & Garden,8,56.09,South,448.76
+ORD_000782,2024-05-12,CUST_0007,Basketball (Sports),Clothing,6,32.83,North,196.95
+ORD_000754,2024-05-12,CUST_0078,Plant (Home & Garden),Electronics,5,35.34,South,176.7
+ORD_000944,2024-05-12,CUST_0017,Coffee Maker (Home & Garden),Clothing,3,69.77,South,209.3
+ORD_000724,2024-05-12,CUST_0037,Tennis Racket (Sports),Sports,6,76.61,South,459.67
+ORD_000966,2024-05-13,CUST_0062,Monitor (Electronics),Electronics,10,278.8,North,2787.99
+ORD_000065,2024-05-13,CUST_0051,Plant (Home & Garden),Electronics,6,37.93,North,227.55
+ORD_000932,2024-05-13,CUST_0026,Cookbook (Books),Books,5,25.23,South,126.16
+ORD_000691,2024-05-13,CUST_0030,Treadmill (Sports),Electronics,8,958.64,West,7669.14
+ORD_000640,2024-05-13,CUST_0042,Headphones (Electronics),Home & Garden,3,86.36,South,259.08
+ORD_000152,2024-05-13,CUST_0077,Novel (Books),Clothing,10,16.99,West,169.9
+ORD_000106,2024-05-14,CUST_0025,Socks (Clothing),Clothing,4,9.47,South,37.88
+ORD_000518,2024-05-14,CUST_0078,Tennis Racket (Sports),Sports,10,56.95,North,569.55
+ORD_000367,2024-05-14,CUST_0040,Socks (Clothing),Clothing,7,7.43,North,52.0
+ORD_000291,2024-05-14,CUST_0025,Tablet (Electronics),Home & Garden,9,323.88,East,2914.92
+ORD_000039,2024-05-14,CUST_0096,Textbook (Books),Clothing,5,98.22,West,491.09
+ORD_000098,2024-05-15,CUST_0078,Vacuum (Home & Garden),Home & Garden,8,146.07,North,1168.59
+ORD_000939,2024-05-15,CUST_0003,Yoga Mat (Sports),Sports,10,45.31,West,453.06
+ORD_000678,2024-05-15,CUST_0065,Plant (Home & Garden),Electronics,3,32.71,South,98.13
+ORD_000094,2024-05-15,CUST_0089,Laptop (Electronics),Books,3,898.62,North,2695.86
+ORD_000603,2024-05-15,CUST_0055,Tool Set (Home & Garden),Sports,5,129.5,South,647.49
+ORD_000290,2024-05-15,CUST_0083,Basketball (Sports),Home & Garden,10,27.29,North,272.9
+ORD_000921,2024-05-16,CUST_0077,Vacuum (Home & Garden),Home & Garden,4,149.24,North,596.98
+ORD_000594,2024-05-16,CUST_0057,Smartphone (Electronics),Books,2,810.93,North,1621.85
+ORD_000431,2024-05-16,CUST_0007,Monitor (Electronics),Electronics,1,224.32,West,224.32
+ORD_000355,2024-05-16,CUST_0036,Yoga Mat (Sports),Books,1,39.3,South,39.3
+ORD_000127,2024-05-16,CUST_0097,Vacuum (Home & Garden),Electronics,7,175.69,South,1229.85
+ORD_000170,2024-05-16,CUST_0082,Coffee Maker (Home & Garden),Books,2,75.27,West,150.55
+ORD_000997,2024-05-16,CUST_0075,Jacket (Clothing),Home & Garden,9,133.92,South,1205.27
+ORD_000886,2024-05-17,CUST_0062,Dress (Clothing),Home & Garden,6,95.8,North,574.83
+ORD_000971,2024-05-17,CUST_0080,Coffee Maker (Home & Garden),Sports,6,68.07,West,408.39
+ORD_000527,2024-05-17,CUST_0079,Yoga Mat (Sports),Clothing,1,47.96,West,47.96
+ORD_000785,2024-05-17,CUST_0027,Biography (Books),Electronics,3,34.3,North,102.9
+ORD_000471,2024-05-17,CUST_0071,Smartphone (Electronics),Electronics,8,634.12,North,5072.93
+ORD_000213,2024-05-18,CUST_0023,T-Shirt (Clothing),Home & Garden,6,26.24,East,157.42
+ORD_000096,2024-05-18,CUST_0060,Monitor (Electronics),Electronics,9,240.43,South,2163.9
+ORD_000961,2024-05-18,CUST_0100,Dumbbells (Sports),Electronics,6,95.15,West,570.89
+ORD_000554,2024-05-19,CUST_0008,Cookbook (Books),Clothing,9,23.72,North,213.46
+ORD_000250,2024-05-19,CUST_0020,Tennis Racket (Sports),Home & Garden,10,69.35,North,693.51
+ORD_000485,2024-05-19,CUST_0080,Jacket (Clothing),Electronics,7,120.15,North,841.07
+ORD_000432,2024-05-19,CUST_0027,Tool Set (Home & Garden),Electronics,4,138.36,North,553.42
+ORD_000567,2024-05-19,CUST_0022,Biography (Books),Home & Garden,4,29.81,West,119.22
+ORD_000952,2024-05-19,CUST_0055,T-Shirt (Clothing),Home & Garden,7,23.59,North,165.12
+ORD_000623,2024-05-20,CUST_0100,Novel (Books),Clothing,3,15.02,West,45.06
+ORD_000591,2024-05-20,CUST_0073,Blender (Home & Garden),Home & Garden,7,46.77,East,327.36
+ORD_000503,2024-05-20,CUST_0096,Dumbbells (Sports),Home & Garden,7,68.36,West,478.51
+ORD_000688,2024-05-20,CUST_0060,Laptop (Electronics),Electronics,4,995.33,East,3981.31
+ORD_000550,2024-05-20,CUST_0064,Tablet (Electronics),Sports,4,376.69,West,1506.75
+ORD_000124,2024-05-21,CUST_0096,Novel (Books),Books,6,14.3,West,85.78
+ORD_000956,2024-05-21,CUST_0052,T-Shirt (Clothing),Sports,5,20.25,North,101.24
+ORD_000761,2024-05-21,CUST_0010,Jacket (Clothing),Books,7,109.76,East,768.35
+ORD_000375,2024-05-21,CUST_0069,Dress (Clothing),Electronics,6,85.95,North,515.73
+ORD_000285,2024-05-21,CUST_0016,Dumbbells (Sports),Sports,8,88.95,East,711.6
+ORD_000579,2024-05-21,CUST_0098,Headphones (Electronics),Clothing,10,76.67,East,766.71
+ORD_000377,2024-05-22,CUST_0089,Vacuum (Home & Garden),Home & Garden,4,151.93,West,607.7
+ORD_000658,2024-05-22,CUST_0068,Cookbook (Books),Clothing,10,25.83,North,258.31
+ORD_000139,2024-05-22,CUST_0045,Jacket (Clothing),Electronics,5,120.35,East,601.77
+ORD_000984,2024-05-22,CUST_0026,Jeans (Clothing),Clothing,9,62.87,West,565.84
+ORD_000458,2024-05-23,CUST_0090,Tennis Racket (Sports),Electronics,10,65.56,South,655.65
+ORD_000802,2024-05-23,CUST_0080,Textbook (Books),Sports,3,128.25,North,384.76
+ORD_000214,2024-05-23,CUST_0096,Blender (Home & Garden),Home & Garden,3,46.95,East,140.85
+ORD_000451,2024-05-23,CUST_0028,Tennis Racket (Sports),Electronics,2,55.67,North,111.34
+ORD_000563,2024-05-23,CUST_0093,Yoga Mat (Sports),Electronics,9,42.53,North,382.78
+ORD_000413,2024-05-23,CUST_0100,Vacuum (Home & Garden),Sports,7,215.68,West,1509.79
+ORD_000665,2024-05-23,CUST_0009,Basketball (Sports),Clothing,5,32.98,East,164.89
+ORD_000374,2024-05-23,CUST_0051,Biography (Books),Sports,7,32.74,South,229.21
+ORD_000242,2024-05-23,CUST_0031,Socks (Clothing),Sports,7,6.45,West,45.12
+ORD_000573,2024-05-23,CUST_0080,Monitor (Electronics),Books,1,258.31,West,258.31
+ORD_000207,2024-05-24,CUST_0065,Textbook (Books),Sports,9,127.21,South,1144.85
+ORD_000588,2024-05-24,CUST_0016,Novel (Books),Books,7,13.6,South,95.22
+ORD_000685,2024-05-24,CUST_0063,Monitor (Electronics),Sports,8,243.39,East,1947.08
+ORD_000731,2024-05-24,CUST_0016,Headphones (Electronics),Home & Garden,7,87.02,West,609.13
+ORD_000786,2024-05-24,CUST_0026,Tennis Racket (Sports),Home & Garden,2,58.05,South,116.1
+ORD_000756,2024-05-24,CUST_0016,Smartphone (Electronics),Home & Garden,3,729.11,West,2187.33
+ORD_000292,2024-05-24,CUST_0016,T-Shirt (Clothing),Clothing,6,27.63,North,165.79
+ORD_000420,2024-05-24,CUST_0051,Dumbbells (Sports),Electronics,10,70.1,East,700.97
+ORD_000882,2024-05-24,CUST_0088,Biography (Books),Electronics,10,24.85,East,248.53
+ORD_000607,2024-05-24,CUST_0018,Tool Set (Home & Garden),Electronics,6,96.49,North,578.91
+ORD_000070,2024-05-25,CUST_0087,Tool Set (Home & Garden),Books,10,102.89,North,1028.94
+ORD_000889,2024-05-25,CUST_0068,Headphones (Electronics),Clothing,10,93.15,East,931.52
+ORD_000705,2024-05-25,CUST_0038,Tennis Racket (Sports),Clothing,7,67.7,North,473.91
+ORD_000654,2024-05-25,CUST_0040,T-Shirt (Clothing),Home & Garden,9,29.19,South,262.69
+ORD_000584,2024-05-25,CUST_0069,Headphones (Electronics),Sports,10,90.74,West,907.39
+ORD_000275,2024-05-25,CUST_0088,Basketball (Sports),Electronics,2,27.13,West,54.26
+ORD_000652,2024-05-26,CUST_0018,Treadmill (Sports),Clothing,9,1024.52,South,9220.65
+ORD_000472,2024-05-26,CUST_0009,Coffee Maker (Home & Garden),Electronics,7,79.64,North,557.47
+ORD_000419,2024-05-26,CUST_0016,Comics (Books),Books,5,11.55,East,57.77
+ORD_000198,2024-05-26,CUST_0045,Treadmill (Sports),Electronics,5,850.85,North,4254.27
+ORD_000224,2024-05-26,CUST_0091,Blender (Home & Garden),Home & Garden,2,48.74,North,97.49
+ORD_000222,2024-05-26,CUST_0057,Dress (Clothing),Electronics,5,91.43,East,457.16
+ORD_000313,2024-05-26,CUST_0010,Plant (Home & Garden),Books,9,32.74,West,294.67
+ORD_000255,2024-05-26,CUST_0066,Laptop (Electronics),Books,7,1126.57,West,7885.96
+ORD_000816,2024-05-26,CUST_0071,Coffee Maker (Home & Garden),Electronics,8,81.96,West,655.67
+ORD_000555,2024-05-26,CUST_0091,Yoga Mat (Sports),Books,8,36.32,North,290.55
+ORD_000258,2024-05-27,CUST_0041,Monitor (Electronics),Clothing,4,246.97,North,987.9
+ORD_000626,2024-05-27,CUST_0062,Smartphone (Electronics),Books,9,731.28,West,6581.52
+ORD_000225,2024-05-27,CUST_0045,Laptop (Electronics),Clothing,5,1124.36,South,5621.79
+ORD_000288,2024-05-27,CUST_0019,Comics (Books),Books,5,10.79,East,53.94
+ORD_000220,2024-05-27,CUST_0097,Treadmill (Sports),Sports,2,748.21,South,1496.42
+ORD_000720,2024-05-28,CUST_0052,Dumbbells (Sports),Electronics,5,91.88,East,459.4
+ORD_000648,2024-05-28,CUST_0058,Novel (Books),Sports,8,15.8,South,126.42
+ORD_000823,2024-05-28,CUST_0007,Textbook (Books),Clothing,10,127.49,South,1274.88
+ORD_000016,2024-05-29,CUST_0025,Jacket (Clothing),Clothing,4,100.72,South,402.88
+ORD_000387,2024-05-29,CUST_0070,Smartphone (Electronics),Electronics,4,805.29,West,3221.17
+ORD_000909,2024-05-29,CUST_0082,Yoga Mat (Sports),Sports,4,43.72,North,174.88
+ORD_000759,2024-05-30,CUST_0019,Vacuum (Home & Garden),Clothing,10,146.59,South,1465.9
+ORD_000237,2024-05-30,CUST_0091,Yoga Mat (Sports),Clothing,9,53.69,West,483.22
+ORD_000572,2024-05-30,CUST_0017,Jeans (Clothing),Home & Garden,9,56.36,East,507.27
+ORD_000798,2024-05-30,CUST_0097,Yoga Mat (Sports),Books,5,42.06,South,210.28
+ORD_000348,2024-05-30,CUST_0063,Monitor (Electronics),Sports,8,303.86,West,2430.89
+ORD_000112,2024-05-30,CUST_0028,Novel (Books),Home & Garden,5,16.14,East,80.69
+ORD_000535,2024-05-30,CUST_0061,Yoga Mat (Sports),Home & Garden,5,45.74,North,228.71
+ORD_000970,2024-05-30,CUST_0010,Vacuum (Home & Garden),Electronics,3,144.91,West,434.72
+ORD_000138,2024-05-30,CUST_0094,Blender (Home & Garden),Home & Garden,8,59.45,South,475.57
+ORD_000868,2024-05-30,CUST_0090,Biography (Books),Electronics,7,24.69,East,172.8
+ORD_000534,2024-05-31,CUST_0096,Treadmill (Sports),Electronics,1,1024.67,East,1024.67
+ORD_000529,2024-05-31,CUST_0062,Laptop (Electronics),Home & Garden,8,1133.08,South,9064.65
+ORD_000259,2024-05-31,CUST_0006,Yoga Mat (Sports),Clothing,8,46.94,East,375.52
+ORD_000364,2024-05-31,CUST_0056,Vacuum (Home & Garden),Sports,2,152.91,West,305.81
+ORD_000985,2024-05-31,CUST_0090,Comics (Books),Electronics,2,9.9,North,19.79
+ORD_000919,2024-05-31,CUST_0047,Treadmill (Sports),Electronics,3,1005.43,North,3016.29
+ORD_000175,2024-05-31,CUST_0060,Vacuum (Home & Garden),Home & Garden,3,195.47,South,586.42
+ORD_000014,2024-05-31,CUST_0006,T-Shirt (Clothing),Clothing,1,20.78,East,20.78
+ORD_000484,2024-05-31,CUST_0091,Socks (Clothing),Books,8,7.54,South,60.29
+ORD_000926,2024-05-31,CUST_0019,Vacuum (Home & Garden),Books,9,190.54,South,1714.84
+ORD_000263,2024-05-31,CUST_0045,Jacket (Clothing),Home & Garden,10,124.08,South,1240.77
+ORD_000670,2024-05-31,CUST_0056,Smartphone (Electronics),Electronics,9,646.16,South,5815.42
+ORD_000384,2024-06-01,CUST_0025,Basketball (Sports),Home & Garden,3,31.06,South,93.17
+ORD_000363,2024-06-01,CUST_0002,Monitor (Electronics),Clothing,6,236.99,East,1421.94
+ORD_000695,2024-06-01,CUST_0084,Treadmill (Sports),Electronics,9,973.78,East,8763.98
+ORD_000635,2024-06-01,CUST_0054,Socks (Clothing),Home & Garden,4,6.74,West,26.96
+ORD_000273,2024-06-01,CUST_0018,Biography (Books),Books,5,32.03,South,160.16
+ORD_000082,2024-06-02,CUST_0041,Dress (Clothing),Books,6,85.0,North,510.01
+ORD_000861,2024-06-02,CUST_0013,Socks (Clothing),Books,9,7.23,North,65.04
+ORD_000746,2024-06-02,CUST_0007,Dumbbells (Sports),Books,10,70.24,West,702.37
+ORD_000946,2024-06-02,CUST_0076,Yoga Mat (Sports),Electronics,1,50.45,South,50.45
+ORD_000450,2024-06-02,CUST_0098,Coffee Maker (Home & Garden),Home & Garden,5,83.38,East,416.91
+ORD_000513,2024-06-02,CUST_0017,Tennis Racket (Sports),Clothing,4,69.5,East,278.0
+ORD_000809,2024-06-03,CUST_0087,Monitor (Electronics),Books,10,252.07,North,2520.71
+ORD_000684,2024-06-03,CUST_0086,Plant (Home & Garden),Home & Garden,5,34.9,West,174.5
+ORD_000350,2024-06-03,CUST_0094,Tablet (Electronics),Electronics,8,407.22,East,3257.79
+ORD_000834,2024-06-03,CUST_0030,Basketball (Sports),Electronics,3,35.11,East,105.32
+ORD_000169,2024-06-03,CUST_0019,Plant (Home & Garden),Electronics,2,29.75,East,59.51
+ORD_000671,2024-06-04,CUST_0051,Textbook (Books),Home & Garden,5,138.52,South,692.62
+ORD_000085,2024-06-05,CUST_0044,Blender (Home & Garden),Sports,2,50.6,West,101.19
+ORD_000522,2024-06-05,CUST_0027,T-Shirt (Clothing),Sports,1,28.64,South,28.64
+ORD_000687,2024-06-05,CUST_0055,Textbook (Books),Home & Garden,10,108.1,West,1081.03
+ORD_000020,2024-06-06,CUST_0016,Treadmill (Sports),Clothing,8,805.26,South,6442.11
+ORD_000319,2024-06-06,CUST_0095,Cookbook (Books),Home & Garden,2,29.18,South,58.36
+ORD_000418,2024-06-06,CUST_0089,Dumbbells (Sports),Electronics,1,92.82,West,92.82
+ORD_000299,2024-06-06,CUST_0034,Vacuum (Home & Garden),Electronics,4,152.42,East,609.69
+ORD_000238,2024-06-07,CUST_0006,Monitor (Electronics),Electronics,5,283.07,North,1415.35
+ORD_000659,2024-06-07,CUST_0049,Biography (Books),Clothing,6,35.52,East,213.14
+ORD_000613,2024-06-07,CUST_0004,Headphones (Electronics),Home & Garden,7,92.26,South,645.82
+ORD_000252,2024-06-08,CUST_0017,Blender (Home & Garden),Books,7,60.84,South,425.89
+ORD_000644,2024-06-08,CUST_0023,Textbook (Books),Books,4,135.99,West,543.97
+ORD_000811,2024-06-08,CUST_0034,Textbook (Books),Electronics,5,109.69,South,548.45
+ORD_000178,2024-06-08,CUST_0019,Headphones (Electronics),Home & Garden,6,93.61,East,561.64
+ORD_000482,2024-06-08,CUST_0027,Textbook (Books),Clothing,3,141.88,South,425.65
+ORD_000204,2024-06-08,CUST_0026,Smartphone (Electronics),Clothing,8,799.14,South,6393.09
+ORD_000144,2024-06-08,CUST_0082,Yoga Mat (Sports),Home & Garden,7,52.28,West,365.96
+ORD_000203,2024-06-08,CUST_0085,Textbook (Books),Clothing,1,143.9,South,143.9
+ORD_000332,2024-06-08,CUST_0052,Treadmill (Sports),Home & Garden,6,1034.68,North,6208.08
+ORD_000024,2024-06-09,CUST_0028,Smartphone (Electronics),Clothing,2,635.09,South,1270.18
+ORD_000354,2024-06-09,CUST_0013,Blender (Home & Garden),Electronics,8,59.03,North,472.27
+ORD_000333,2024-06-09,CUST_0069,Novel (Books),Electronics,7,13.74,North,96.2
+ORD_000686,2024-06-09,CUST_0057,Tool Set (Home & Garden),Home & Garden,10,131.27,South,1312.69
+ORD_000490,2024-06-09,CUST_0075,Plant (Home & Garden),Sports,9,41.61,West,374.48
+ORD_000228,2024-06-09,CUST_0088,Dumbbells (Sports),Electronics,10,100.92,South,1009.19
+ORD_000637,2024-06-09,CUST_0043,Laptop (Electronics),Books,5,1074.99,West,5374.96
+ORD_000715,2024-06-09,CUST_0057,Dress (Clothing),Books,1,101.38,North,101.38
+ORD_000497,2024-06-09,CUST_0059,Basketball (Sports),Clothing,7,26.65,North,186.57
+ORD_000262,2024-06-09,CUST_0006,Plant (Home & Garden),Sports,9,38.68,South,348.08
+ORD_000282,2024-06-09,CUST_0049,Socks (Clothing),Books,5,7.83,East,39.16
+ORD_000965,2024-06-09,CUST_0054,Smartphone (Electronics),Books,9,654.05,East,5886.46
+ORD_000109,2024-06-10,CUST_0013,Yoga Mat (Sports),Electronics,2,47.96,North,95.92
+ORD_000998,2024-06-10,CUST_0002,Blender (Home & Garden),Home & Garden,1,58.06,North,58.06
+ORD_000747,2024-06-10,CUST_0044,Novel (Books),Sports,7,16.24,West,113.65
+ORD_000072,2024-06-10,CUST_0077,Socks (Clothing),Electronics,1,8.73,South,8.73
+ORD_000515,2024-06-10,CUST_0023,Textbook (Books),Books,8,138.38,South,1107.0
+ORD_000280,2024-06-11,CUST_0025,Jacket (Clothing),Electronics,6,132.7,West,796.2
+ORD_000100,2024-06-11,CUST_0036,Dumbbells (Sports),Electronics,5,77.42,East,387.11
+ORD_000099,2024-06-11,CUST_0041,Biography (Books),Electronics,10,31.72,West,317.25
+ORD_000487,2024-06-11,CUST_0044,Tennis Racket (Sports),Books,10,52.1,South,521.03
+ORD_000582,2024-06-11,CUST_0081,Laptop (Electronics),Electronics,2,925.24,South,1850.48
+ORD_000987,2024-06-11,CUST_0071,Dress (Clothing),Clothing,2,68.37,East,136.75
+ORD_000651,2024-06-12,CUST_0071,Dress (Clothing),Books,1,87.09,North,87.09
+ORD_000267,2024-06-12,CUST_0040,Tool Set (Home & Garden),Sports,5,125.87,North,629.35
+ORD_000221,2024-06-12,CUST_0021,Treadmill (Sports),Books,2,960.98,South,1921.95
+ORD_000676,2024-06-12,CUST_0038,Jeans (Clothing),Home & Garden,8,63.52,East,508.19
+ORD_000060,2024-06-12,CUST_0008,Comics (Books),Sports,8,9.04,East,72.34
+ORD_000524,2024-06-12,CUST_0050,T-Shirt (Clothing),Home & Garden,3,29.0,West,86.99
+ORD_000526,2024-06-12,CUST_0008,Jacket (Clothing),Electronics,1,128.2,West,128.2
+ORD_000172,2024-06-13,CUST_0055,Plant (Home & Garden),Clothing,5,39.97,West,199.86
+ORD_000600,2024-06-13,CUST_0086,Vacuum (Home & Garden),Electronics,2,203.42,South,406.84
+ORD_000729,2024-06-13,CUST_0021,Blender (Home & Garden),Electronics,10,56.04,North,560.35
+ORD_000766,2024-06-14,CUST_0022,Tennis Racket (Sports),Clothing,1,57.37,South,57.37
+ORD_000268,2024-06-14,CUST_0003,Plant (Home & Garden),Electronics,6,41.08,North,246.49
+ORD_000776,2024-06-14,CUST_0045,Tennis Racket (Sports),Books,1,68.31,South,68.31
+ORD_000601,2024-06-14,CUST_0022,Monitor (Electronics),Home & Garden,6,320.09,East,1920.55
+ORD_000638,2024-06-14,CUST_0039,Jacket (Clothing),Sports,8,126.99,South,1015.91
+ORD_000630,2024-06-15,CUST_0088,Jacket (Clothing),Electronics,6,121.24,East,727.42
+ORD_000042,2024-06-15,CUST_0039,Treadmill (Sports),Electronics,3,782.98,North,2348.93
+ORD_000578,2024-06-15,CUST_0039,Tool Set (Home & Garden),Clothing,2,99.68,West,199.37
+ORD_000616,2024-06-15,CUST_0027,Vacuum (Home & Garden),Electronics,4,205.09,North,820.36
+ORD_000498,2024-06-16,CUST_0081,Comics (Books),Electronics,2,10.92,West,21.83
+ORD_000895,2024-06-16,CUST_0058,Novel (Books),Electronics,2,16.07,South,32.13
+ORD_000411,2024-06-16,CUST_0049,Jeans (Clothing),Electronics,1,48.46,West,48.46
+ORD_000592,2024-06-16,CUST_0069,Vacuum (Home & Garden),Electronics,7,173.84,West,1216.87
+ORD_000229,2024-06-16,CUST_0047,Comics (Books),Clothing,8,8.59,East,68.73
+ORD_000975,2024-06-16,CUST_0029,Tool Set (Home & Garden),Sports,5,124.38,South,621.91
+ORD_000281,2024-06-17,CUST_0045,Tool Set (Home & Garden),Sports,4,99.8,West,399.18
+ORD_000899,2024-06-17,CUST_0018,Tablet (Electronics),Books,5,291.83,South,1459.17
+ORD_000149,2024-06-18,CUST_0047,Laptop (Electronics),Books,9,831.84,South,7486.55
+ORD_000393,2024-06-18,CUST_0084,Biography (Books),Sports,5,25.34,West,126.72
+ORD_000820,2024-06-18,CUST_0031,Laptop (Electronics),Books,6,875.1,West,5250.58
+ORD_000593,2024-06-18,CUST_0042,Coffee Maker (Home & Garden),Clothing,7,87.29,South,611.05
+ORD_000359,2024-06-18,CUST_0074,Tool Set (Home & Garden),Home & Garden,4,109.53,South,438.11
+ORD_000030,2024-06-18,CUST_0058,Blender (Home & Garden),Clothing,6,58.97,South,353.83
+ORD_000492,2024-06-19,CUST_0033,Novel (Books),Home & Garden,2,14.12,West,28.25
+ORD_000140,2024-06-19,CUST_0013,T-Shirt (Clothing),Electronics,8,24.42,South,195.32
+ORD_000318,2024-06-20,CUST_0073,Monitor (Electronics),Electronics,9,304.23,West,2738.06
+ORD_000116,2024-06-20,CUST_0063,Socks (Clothing),Electronics,8,8.08,West,64.64
+ORD_000174,2024-06-20,CUST_0092,Plant (Home & Garden),Sports,4,36.84,South,147.34
+ORD_000055,2024-06-20,CUST_0038,Dress (Clothing),Sports,5,92.97,South,464.84
+ORD_000202,2024-06-20,CUST_0086,Smartphone (Electronics),Electronics,6,634.37,North,3806.23
+ORD_000972,2024-06-20,CUST_0016,Socks (Clothing),Books,8,8.66,East,69.26
+ORD_000643,2024-06-21,CUST_0018,Headphones (Electronics),Clothing,8,71.61,North,572.87
+ORD_000737,2024-06-21,CUST_0092,Blender (Home & Garden),Electronics,2,51.92,West,103.83
+ORD_000942,2024-06-21,CUST_0042,Smartphone (Electronics),Sports,7,642.35,East,4496.46
+ORD_000622,2024-06-21,CUST_0055,Headphones (Electronics),Sports,6,83.18,South,499.05
+ORD_000370,2024-06-21,CUST_0023,Laptop (Electronics),Electronics,5,1164.71,North,5823.56
+ORD_000645,2024-06-21,CUST_0054,Socks (Clothing),Sports,6,7.77,South,46.59
+ORD_000590,2024-06-22,CUST_0037,Yoga Mat (Sports),Electronics,3,37.7,East,113.1
+ORD_000342,2024-06-22,CUST_0042,Monitor (Electronics),Books,4,304.78,South,1219.12
+ORD_000120,2024-06-23,CUST_0056,Cookbook (Books),Home & Garden,1,21.46,South,21.46
+ORD_000032,2024-06-23,CUST_0022,Cookbook (Books),Home & Garden,3,24.58,East,73.73
+ORD_000346,2024-06-23,CUST_0008,T-Shirt (Clothing),Books,1,24.89,South,24.89
+ORD_000057,2024-06-23,CUST_0093,Tablet (Electronics),Electronics,6,308.96,North,1853.78
+ORD_000295,2024-06-24,CUST_0001,Smartphone (Electronics),Electronics,6,676.04,East,4056.24
+ORD_000357,2024-06-24,CUST_0012,Monitor (Electronics),Sports,9,271.06,West,2439.57
+ORD_000459,2024-06-24,CUST_0048,Plant (Home & Garden),Clothing,5,31.68,West,158.39
+ORD_000552,2024-06-25,CUST_0038,Tool Set (Home & Garden),Electronics,6,128.26,East,769.55
+ORD_000831,2024-06-25,CUST_0071,Jacket (Clothing),Home & Garden,6,135.63,South,813.77
+ORD_000706,2024-06-25,CUST_0014,Dress (Clothing),Clothing,6,69.69,South,418.12
+ORD_000714,2024-06-25,CUST_0019,Treadmill (Sports),Electronics,5,965.6,North,4827.99
+ORD_000530,2024-06-25,CUST_0047,Dumbbells (Sports),Electronics,3,100.69,North,302.08
+ORD_000812,2024-06-26,CUST_0097,Tool Set (Home & Garden),Electronics,1,122.59,West,122.59
+ORD_000680,2024-06-26,CUST_0024,Dress (Clothing),Sports,8,71.5,South,571.99
+ORD_000236,2024-06-26,CUST_0084,Monitor (Electronics),Home & Garden,4,267.8,South,1071.21
+ORD_000486,2024-06-26,CUST_0071,Treadmill (Sports),Sports,6,896.58,North,5379.5
+ORD_000967,2024-06-26,CUST_0001,Plant (Home & Garden),Sports,3,34.14,West,102.42
+ORD_000595,2024-06-26,CUST_0066,Cookbook (Books),Electronics,6,26.65,North,159.89
+ORD_000993,2024-06-26,CUST_0067,Novel (Books),Home & Garden,10,17.33,South,173.31
+ORD_000764,2024-06-27,CUST_0012,Treadmill (Sports),Electronics,8,844.65,East,6757.23
+ORD_000936,2024-06-27,CUST_0082,Basketball (Sports),Sports,2,34.51,West,69.02
+ORD_000132,2024-06-27,CUST_0026,Jeans (Clothing),Electronics,2,44.64,South,89.28
+ORD_000941,2024-06-27,CUST_0097,Treadmill (Sports),Sports,7,863.36,West,6043.5
+ORD_000452,2024-06-27,CUST_0003,Biography (Books),Home & Garden,6,35.05,South,210.29
+ORD_000774,2024-06-27,CUST_0018,Cookbook (Books),Clothing,4,25.37,East,101.48
+ORD_000491,2024-06-27,CUST_0042,Vacuum (Home & Garden),Books,1,155.46,South,155.46
+ORD_000569,2024-06-28,CUST_0016,Cookbook (Books),Clothing,7,23.16,South,162.15
+ORD_000180,2024-06-28,CUST_0052,Jacket (Clothing),Sports,8,109.89,North,879.14
+ORD_000902,2024-06-28,CUST_0024,Basketball (Sports),Clothing,8,32.69,West,261.54
+ORD_000852,2024-06-28,CUST_0027,Tool Set (Home & Garden),Sports,7,97.4,South,681.79
+ORD_000470,2024-06-28,CUST_0059,Coffee Maker (Home & Garden),Books,5,66.51,South,332.56
+ORD_000001,2024-06-28,CUST_0033,Tool Set (Home & Garden),Electronics,10,96.33,West,963.28
+ORD_000392,2024-06-28,CUST_0075,Tool Set (Home & Garden),Sports,9,129.57,North,1166.13
